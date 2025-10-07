@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<!-- The original design uses "Expo Arabic" font, which is not a standard web font. "Tajawal" is used as a substitute. -->
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:hero */
+.hero-section {
+  padding-top: 108px;
+}
+.hero-section .container {
+  display: flex;
+  justify-content: center;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.hero-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+.hero-title {
+  background: var(--color-primary-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.breadcrumb a {
+  color: var(--color-text-subtle);
+  font-size: 24px;
+  font-weight: 500;
+}
+.breadcrumb-arrow {
+  width: 28px;
+  height: 28px;
+  transform: rotate(-180deg);
+}
+.hero-subtitle {
+  color: var(--color-text-muted);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  max-width: 285px;
+}
+@media (max-width: 768px) {
+  .hero-title-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero-title {
+    font-size: 48px;
+  }
+  .breadcrumb a {
+    font-size: 20px;
+  }
+}
+
+/* CSS for section section:leaders */
+.leaders-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 58px;
+}
+.leaders-title {
+  color: var(--color-text-primary);
+  font-size: 48px;
+  font-weight: 500;
+  text-align: right;
+}
+.leaders-content-wrapper {
+  background-image: url('images/410_3611.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  padding: 64px 0;
+}
+.leaders-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 85px;
+}
+.leader-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 64px 9px;
+  border-radius: 40px;
+  text-align: center;
+  flex-shrink: 0;
+  width: 354px;
+  box-sizing: border-box;
+}
+.leader-card-1 {
+  background-color: var(--color-card-bg-1);
+}
+.leader-card-2 {
+  background-color: var(--color-card-bg-2);
+  margin-top: 64px;
+}
+.leader-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.leader-name {
+  color: var(--color-text-secondary);
+  font-size: 36px;
+  font-weight: 500;
+}
+.leader-role {
+  color: var(--color-text-secondary);
+  font-size: 24px;
+  font-weight: 300;
+}
+.leader-image {
+  width: 100%;
+  height: auto;
+  border-radius: 40px;
+}
+.leader-description {
+  color: var(--color-text-muted);
+  font-size: 24px;
+  line-height: 1.2;
+}
+.leaders-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  max-width: 452px;
+  align-self: center;
+}
+.text-block-title {
+  color: var(--color-text-primary);
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.text-block-description {
+  color: var(--color-text-darker);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+@media (max-width: 1400px) {
+  .leaders-grid {
+    flex-wrap: wrap;
+  }
+  .leaders-text-block {
+    order: -1;
+    text-align: center;
+    align-items: center;
+    max-width: 600px;
+    margin-bottom: 40px;
+  }
+}
+@media (max-width: 768px) {
+  .leaders-title {
+    text-align: center;
+    font-size: 36px;
+  }
+  .leader-card {
+    width: 100%;
+    max-width: 354px;
+  }
+  .leader-card-2 {
+    margin-top: 0;
+  }
+  .text-block-title {
+    font-size: 36px;
+  }
+  .leader-description, .text-block-description {
+    font-size: 20px;
+  }
+}
+
+/* CSS for section section:members */
+.members-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 96px;
+}
+.members-section-title {
+  color: #ffffff;
+  font-size: 48px;
+  font-weight: 500;
+  text-align: center;
+}
+.department-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.tab-button {
+  background-color: var(--color-card-bg-1);
+  color: var(--color-text-subtle);
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 400;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.tab-button.active, .tab-button:hover {
+  background-color: var(--color-accent);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 61px;
+  justify-content: center;
+  width: 100%;
+}
+.member-card {
+  position: relative;
+  width: 310px;
+  height: 538px;
+  margin: 0 auto;
+}
+.member-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 310px;
+  height: 312px;
+  border: 4px solid var(--color-card-bg-3);
+  border-radius: 32px;
+  object-fit: cover;
+}
+.member-info {
+  position: absolute;
+  top: 258px;
+  left: 0;
+  width: 100%;
+  height: 280px;
+  background-color: var(--color-card-bg-3);
+  border-radius: 32px;
+  padding: 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+}
+.member-info-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.member-name {
+  color: var(--color-text-secondary);
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.member-role {
+  color: var(--color-text-secondary);
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.2;
+}
+.member-description {
+  color: var(--color-text-muted);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+@media (max-width: 1400px) {
+  .members-grid {
+    gap: 40px;
+  }
+}
+@media (max-width: 768px) {
+  .members-section .container {
+    gap: 48px;
+  }
+  .members-section-title {
+    font-size: 36px;
+  }
+  .members-grid {
+    gap: 80px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+  padding-top: 128px;
+  padding-bottom: 0;
+}
+.site-footer {
+  background-color: var(--color-footer-bg);
+  border-radius: 100px 100px 0 0;
+  padding-top: 42px;
+  padding-bottom: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+  max-width: 409px;
+  text-align: right;
+}
+.brand-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-logo-image {
+  width: 76px;
+  height: 71px;
+}
+.brand-name {
+  color: #fafaff;
+  font-size: 32px;
+  font-weight: 700;
+}
+.brand-description {
+  color: var(--color-text-darker);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  flex-direction: row-reverse;
+}
+.social-links a {
+  display: inline-block;
+}
+.social-links img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.social-icon-circle {
+  border: 1.5px solid #706b80;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+.social-icon-circle img {
+  width: 20px;
+  height: 20px;
+}
+.footer-links-group {
+  display: flex;
+  gap: 120px;
+  flex-wrap: wrap;
+}
+.footer-links-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: right;
+}
+.footer-links-title {
+  color: var(--color-text-primary);
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+.footer-links-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer-links-column li a {
+  color: var(--color-text-darker);
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+.footer-links-column li a:hover {
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 1200px) {
+  .site-footer {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-brand {
+    align-items: center;
+    text-align: center;
+  }
+  .footer-links-group {
+    justify-content: center;
+    gap: 60px;
+    width: 100%;
+  }
+  .footer-links-column {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-links-group {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-title-wrapper">
+        <h1 class="hero-title">فريقنا</h1>
+        <nav class="breadcrumb">
+          <a href="#">الرئسية</a>
+          <img src="images/409_3477.svg" alt=">" class="breadcrumb-arrow">
+        </nav>
+      </div>
+      <p class="hero-subtitle">وراء كل مشروع ناجح... فريق يعشق الشغل، ويحب التحدي!</p>
+    </div>
+  </div>
+</section>
+<section id="leaders" class="leaders-section">
+  <div class="container">
+    <h2 class="leaders-title">قابل فريقنا</h2>
+    <div class="leaders-content-wrapper">
+      <div class="leaders-grid">
+        <article class="leader-card leader-card-1">
+          <div class="leader-info">
+            <h3 class="leader-name">محمد الغامدي</h3>
+            <p class="leader-role">المدير التنفيذي</p>
+          </div>
+          <img src="images/410_3599.svg" alt="محمد الغامدي" class="leader-image">
+          <p class="leader-description">رؤية واضحة، وقرارات حاسمة، وروح قيادية تحفّز الفريق بكل خطوة.</p>
+        </article>
+        <article class="leader-card leader-card-2">
+          <div class="leader-info">
+            <h3 class="leader-name">أميرة القحطاني</h3>
+            <p class="leader-role">مديرة المشاريع</p>
+          </div>
+          <img src="images/410_3649.svg" alt="أميرة القحطاني" class="leader-image">
+          <p class="leader-description">تنظم الفوضى، وتحوّل الجداول الزمنية إلى إنجازات ملموسة.</p>
+        </article>
+        <div class="leaders-text-block">
+          <h3 class="text-block-title">فريقنا… القلب النابض لكل مشروع ناجح!</h3>
+          <p class="text-block-description">وراء كل فكرة مبهرة، وكل تصميم ذكي، وكل حملة ناجحة… فيه فريق يشتغل من قلب، ويؤمن إن الإبداع جماعي.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="members" class="members-section">
+  <div class="container">
+    <h2 class="members-section-title">أعضاء الفريق المتميزين</h2>
+    <nav class="department-tabs">
+      <button type="button" class="tab-button">قسم التصميم</button>
+      <button type="button" class="tab-button active">قسم الإنتاج الإعلامي</button>
+      <button type="button" class="tab-button">قسم البرمجة والتطوير</button>
+      <button type="button" class="tab-button">قسم التسويق الرقمي</button>
+    </nav>
+    <div class="members-grid">
+      <div class="member-card">
+        <img src="images/I2021_1995_2002_1720.svg" alt="أحمد سامي" class="member-image">
+        <div class="member-info">
+          <div class="member-info-header">
+            <h3 class="member-name">أحمد سامي</h3>
+            <p class="member-role">مخرج فيديوهات</p>
+          </div>
+          <p class="member-description">عدسته ما تفوّت لحظة، ويعرف كيف يحكي القصة بالصورة.</p>
+        </div>
+      </div>
+      <div class="member-card">
+        <img src="images/I2021_1995_2002_1712.svg" alt="فيصل الدوسري" class="member-image">
+        <div class="member-info">
+          <div class="member-info-header">
+            <h3 class="member-name">فيصل الدوسري</h3>
+            <p class="member-role">مصمم موشن جرافيك</p>
+          </div>
+          <p class="member-description">يحرك الرسومات وكأنها تتنفس! شغوف ,يعطي الحياة لكل فكرة.</p>
+        </div>
+      </div>
+      <div class="member-card">
+        <img src="images/I2021_1995_2002_1704.svg" alt="شهد العسيري" class="member-image">
+        <div class="member-info">
+          <div class="member-info-header">
+            <h3 class="member-name">شهد العسيري</h3>
+            <p class="member-role">مصورة فوتوغرافية</p>
+          </div>
+          <p class="member-description">توثق اللحظات بحس فني، ولمسة دفء واضحة.</p>
+        </div>
+      </div>
+      <div class="member-card">
+        <img src="images/I2021_1995_2002_1696.svg" alt="عبدالله المطيري" class="member-image">
+        <div class="member-info">
+          <div class="member-info-header">
+            <h3 class="member-name">عبدالله المطيري</h3>
+            <p class="member-role">مصور مناسبات وفعاليات</p>
+          </div>
+          <p class="member-description">عدسته تلقط اللحظة الصح، وتوثق الأجواء بروح عفوية وذوق فني راقٍ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="footer" class="footer-section">
+  <footer class="site-footer container">
+    <div class="footer-brand">
+      <a href="#" class="brand-logo-link">
+        <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="إسبوت إمباكت Logo" class="brand-logo-image">
+        <span class="brand-name">إسبوت إمباكت</span>
+      </a>
+      <p class="brand-description">نحن لا نقدم خدمات فقط، بل نوفر تجربة متكاملة تجعل مشروعك يبرز بثقة في السوق.</p>
+      <div class="social-links">
+        <a href="#" aria-label="WhatsApp"><img src="images/416_4128.svg" alt="WhatsApp"></a>
+        <a href="#" aria-label="Twitter"><img src="images/416_4126.svg" alt="Twitter"></a>
+        <a href="#" class="social-icon-circle" aria-label="Facebook"><img src="images/416_4125.svg" alt="Facebook"></a>
+        <a href="#" aria-label="Instagram"><img src="images/I416_4123_104_5673.svg" alt="Instagram"></a>
+      </div>
+    </div>
+    <div class="footer-links-group">
+      <div class="footer-links-column">
+        <h4 class="footer-links-title">الشركة</h4>
+        <ul>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#leaders">فريقنا</a></li>
+          <li><a href="#">التوظيف</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-column">
+        <h4 class="footer-links-title">أستكشف</h4>
+        <ul>
+          <li><a href="#">الصفحة الرئيسية</a></li>
+          <li><a href="#">الخدمات</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-column">
+        <h4 class="footer-links-title">الدعم</h4>
+        <ul>
+          <li><a href="#">التواصل</a></li>
+          <li><a href="#">سياسة الخصوصية</a></li>
+          <li><a href="#">شروط الخدمة</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</section>
+</body>
+</html>

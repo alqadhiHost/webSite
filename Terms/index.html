@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شروط الخدمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:hero */
+.hero-section {
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-header {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-title {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 1.2;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.breadcrumb-link {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb-icon {
+  width: 28px;
+  height: 28px;
+  transform: rotate(-180deg);
+}
+
+.hero-subtitle {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  max-width: 382px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .hero-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero-title {
+    font-size: 48px;
+  }
+  .breadcrumb-link {
+    font-size: 20px;
+  }
+}
+
+/* CSS for section section:main */
+.main-section {
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+
+.main-layout {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 48px;
+}
+
+.sidebar-nav {
+  flex-shrink: 0;
+  width: 234px;
+  padding-top: 96px;
+}
+
+.sidebar-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.nav-link {
+  display: block;
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--color-text-subtle);
+  text-align: right;
+  padding: 5px 24px 5px 0;
+  border-right: 2px solid transparent;
+}
+
+.nav-link.active {
+  font-size: 32px;
+  color: var(--color-text-highlight);
+  border-right-color: var(--color-text-highlight);
+}
+
+.content-area {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 96px; /* Approximate spacing between blocks */
+}
+
+.content-block {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.content-title {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  color: var(--color-text-primary);
+  text-align: right;
+}
+
+.content-text, .content-list li {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  text-align: right;
+}
+
+.content-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-right: 20px;
+}
+
+.content-list li {
+  position: relative;
+}
+
+.content-list li::before {
+  content: '•';
+  color: var(--color-text-secondary);
+  position: absolute;
+  right: -20px;
+}
+
+@media (max-width: 1024px) {
+  .main-layout {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+  .sidebar-nav {
+    width: 100%;
+    padding-top: 0;
+    padding-bottom: 40px;
+  }
+  .sidebar-nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+  .nav-link {
+    font-size: 18px;
+  }
+  .nav-link.active {
+    font-size: 20px;
+  }
+  .content-area {
+    width: 100%;
+    max-width: 877px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-title {
+    font-size: 28px;
+  }
+  .content-text, .content-list li {
+    font-size: 18px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+  margin-top: 128px;
+}
+
+.site-footer {
+  background-color: var(--footer-bg);
+  padding: 42px 0;
+  border-radius: 100px 100px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 32px;
+  max-width: 409px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-logo h2 {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: var(--color-brand-light);
+  line-height: 72px;
+}
+
+.footer-logo img {
+  width: 76px;
+  height: 71px;
+}
+
+.footer-description {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 30px;
+  color: var(--color-text-footer-link);
+  text-align: right;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.social-icon-boxed {
+  border: 1.5px solid var(--color-text-subtle);
+  border-radius: 100px;
+  padding: 6px;
+}
+
+.social-icon-boxed img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-links-wrapper {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 100px; /* Adjusted from 221px for better layout */
+  padding-top: 13px;
+}
+
+.link-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.link-column h4 {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--color-text-footer-header);
+  margin-bottom: 16px;
+}
+
+.link-column ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.link-column a {
+  font-family: 'Expo Arabic', 'Tajawal', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--color-text-footer-link);
+}
+
+@media (max-width: 1200px) {
+  .footer-links-wrapper {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .footer-brand, .link-column, .link-column ul {
+    align-items: center;
+    text-align: center;
+  }
+  .footer-description {
+    text-align: center;
+  }
+  .footer-links-wrapper {
+    width: 100%;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-links-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .link-column {
+    width: 100%;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-header">
+        <h1 class="hero-title">شروط الخدمة</h1>
+        <nav class="breadcrumbs">
+          <a href="#" class="breadcrumb-link">الرئيسية</a>
+          <img src="images/401_2056.svg" alt="arrow icon" class="breadcrumb-icon">
+        </nav>
+      </div>
+      <p class="hero-subtitle">مرحبا بك في إسبوت إمباكت باستخدامك لموقعنا أو بطلبك أي من خدماتنا، فأنت توافق على هذه الشروط ،لذا يرجى قراءتها بعناية.</p>
+    </div>
+  </div>
+</section>
+<div class="background-effects">
+  <div class="blur-shape shape-1"></div>
+  <div class="blur-shape shape-2"></div>
+  <div class="blur-shape shape-3"></div>
+</div>
+<section id="main-content" class="main-section">
+  <div class="container">
+    <div class="main-layout">
+      <aside class="sidebar-nav">
+        <nav>
+          <ul>
+            <li><a href="#acceptance" class="nav-link active">قبول الشروط</a></li>
+            <li><a href="#services" class="nav-link">الخدمات التي نقدمها</a></li>
+            <li><a href="#usage" class="nav-link">استخدام الموقع</a></li>
+            <li><a href="#ownership" class="nav-link">حقوق الملكية</a></li>
+            <li><a href="#payment" class="nav-link">الدفع والتعديلات</a></li>
+            <li><a href="#disclaimer" class="nav-link">إخلاء المسؤولية</a></li>
+            <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <main class="content-area">
+        <article id="acceptance" class="content-block">
+          <h2 class="content-title">قبول الشروط</h2>
+          <p class="content-text">باستخدامك هذا الموقع أو طلب أي من خدماتنا (مثل التصميم، البرمجة، التسويق أو الإنتاج الإعلامي)، فإنك تقر بقراءة وفهم والموافقة على شروط الخدمة هذه.</p>
+        </article>
+        <article id="services" class="content-block">
+          <h2 class="content-title">الخدمات التي نقدمها</h2>
+          <ul class="content-list">
+            <li>تصميم تجربة وواجهة المستخدم (UX/UI)</li>
+            <li>برمجة المواقع والتطبيقات</li>
+            <li>التسويق الرقمي والإعلانات المدفوعة</li>
+            <li>إنتاج المحتوى الإعلامي والتصوير</li>
+          </ul>
+        </article>
+        <article id="usage" class="content-block">
+          <h2 class="content-title">استخدام الموقع</h2>
+          <ul class="content-list">
+            <li>يُمنع استخدام الموقع لأي غرض غير قانوني أو ينتهك الحقوق.</li>
+            <li>لا يجوز محاولة اختراق أو تعطيل خدماتنا بأي طريقة.</li>
+          </ul>
+        </article>
+        <article id="ownership" class="content-block">
+          <h2 class="content-title">حقوق الملكية</h2>
+          <ul class="content-list">
+            <li>جميع المحتويات والتصاميم والأكواد التي ننتجها لصالح العميل مملوكة للعميل بعد تسليم المشروع والدفع الكامل.</li>
+            <li>نحتفظ بحق عرض بعض الأعمال في معرض أعمالنا بعد موافقة العميل.</li>
+          </ul>
+        </article>
+        <article id="payment" class="content-block">
+          <h2 class="content-title">الدفع والتعديلات</h2>
+          <ul class="content-list">
+            <li>يتم الاتفاق على الأسعار مسبقًا قبل بدء المشروع.</li>
+            <li>قد نطلب دفعة مقدّمة لبدء العمل.</li>
+            <li>في حال تأخر الدفع، نحتفظ بحق تأجيل أو إيقاف الخدمة.</li>
+            <li>يحق للعميل طلب تعديلات محددة خلال مدة معينة بعد التسليم.</li>
+            <li>يحق لنا تحديث شروط الخدمة في أي وقت، وستُعرض النسخة الجديدة على الموقع.</li>
+          </ul>
+        </article>
+        <article id="disclaimer" class="content-block">
+          <h2 class="content-title">إخلاء المسؤولية</h2>
+          <p class="content-text">نحن نقدم خدماتنا بجودة عالية، ولكن لسنا مسؤولين عن أي أضرار ناتجة عن سوء استخدام الخدمة بعد التسليم.</p>
+        </article>
+        <article id="contact" class="content-block">
+          <h2 class="content-title">تواصل معنا</h2>
+          <ul class="content-list">
+            <li><a href="tel:+966560038560">+966 560 038 560</a></li>
+            <li><a href="mailto:info@spotimpact.co">info@spotimpact.co</a></li>
+          </ul>
+        </article>
+      </main>
+    </div>
+  </div>
+</section>
+<section id="footer" class="footer-section">
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <h2>إسبوت إمباكت</h2>
+          <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="Spot Impact Logo">
+        </div>
+        <p class="footer-description">نحن لا نقدم خدمات فقط، بل نوفر تجربة متكاملة تجعل مشروعك يبرز بثقة في السوق.</p>
+        <div class="social-links">
+          <a href="#"><img src="images/I405_2900_104_5673.svg" alt="Instagram"></a>
+          <a href="#" class="social-icon-boxed"><img src="images/405_2902.svg" alt="Facebook"></a>
+          <a href="#"><img src="images/405_2903.svg" alt="Twitter"></a>
+          <a href="#"><img src="images/405_2905.svg" alt="WhatsApp"></a>
+        </div>
+      </div>
+      <div class="footer-links-wrapper">
+        <div class="link-column">
+          <h4>الشركة</h4>
+          <ul>
+            <li><a href="#">من نحن</a></li>
+            <li><a href="#">فريقنا</a></li>
+            <li><a href="#">التوظيف</a></li>
+          </ul>
+        </div>
+        <div class="link-column">
+          <h4>أستكشف</h4>
+          <ul>
+            <li><a href="#">الصفحة الرئيسية</a></li>
+            <li><a href="#">الخدمات</a></li>
+          </ul>
+        </div>
+        <div class="link-column">
+          <h4>الدعم</h4>
+          <ul>
+            <li><a href="#">التواصل</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+            <li><a href="#">شروط الخدمة</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</section>
+</body>
+</html>

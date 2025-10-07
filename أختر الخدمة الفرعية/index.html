@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:subservice-modal */
+.subservice-modal-container {
+    background-color: #181227;
+    border-radius: 16px;
+    padding: 12px;
+    max-width: 449px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .close-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    line-height: 0;
+  }
+
+  .close-button img {
+    width: 14px;
+    height: 14px;
+  }
+
+  .title-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .title-text {
+    color: #cbc6e0;
+    font-family: 'Cairo', 'Expo Arabic', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .title-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .service-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Aligns items to the right in RTL */
+    gap: 8px;
+  }
+
+  .service-item {
+    width: fit-content; /* Shrink to content width */
+  }
+
+  .service-label {
+    display: flex;
+    justify-content: flex-end; /* Aligns content to the right */
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .service-name {
+    color: #d6d1eb;
+    font-family: 'Cairo', 'Expo Arabic', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.2;
+    text-align: right;
+  }
+
+  .checkbox-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 480px) {
+    .service-list {
+      padding: 0 16px;
+    }
+    .service-name {
+      font-size: 16px;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="subservice-modal" class="subservice-modal-section">
+  <div class="subservice-modal-container" dir="rtl">
+    <header class="modal-header">
+      <button class="close-button" aria-label="Close">
+        <img src="images/330_2090.svg" alt="Close Icon">
+      </button>
+      <div class="title-group">
+        <h2 class="title-text">أختر الخدمة الفرعية</h2>
+        <img src="images/I330_2088_104_7039.svg" alt="" class="title-icon">
+      </div>
+    </header>
+    <ul class="service-list">
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">الجرافكس</span>
+          <img src="images/330_2094.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">تصميم الرسوم المتحركة</span>
+          <img src="images/330_2098.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">التصوير الجوي</span>
+          <img src="images/330_2102.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">التصوير الفوتوغرافي وإنتاج الأفلام</span>
+          <img src="images/330_2106.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">تغطية الفعاليات والمؤتمرات</span>
+          <img src="images/330_2110.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+      <li class="service-item">
+        <label class="service-label">
+          <span class="service-name">تصوير حفلات الزفاف</span>
+          <img src="images/330_2114.svg" alt="checkbox" class="checkbox-icon">
+        </label>
+      </li>
+    </ul>
+  </div>
+</section>
+</body>
+</html>

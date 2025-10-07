@@ -1,0 +1,72 @@
+:root {
+    --bg-dark: #090212;
+    --bg-surface: #0e071e;
+    --bg-input: #181227;
+    --text-primary: #cbc6e0;
+    --text-secondary: #b8b4cb;
+    --text-placeholder: #b8b4cb;
+    --text-light: #e4dffa;
+    --text-white: #ffffff;
+    --border-color: #43404c;
+    --gradient-primary: linear-gradient(215deg, #5565e3 0%, #aa32fa 156.22%);
+    --gradient-text: linear-gradient(149deg, #aa32fa 0%, #5565e3 144.82%);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1536px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+button {
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+}
+
+input, textarea, select {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

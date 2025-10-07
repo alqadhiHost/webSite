@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpotImpact - Digital Success</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Norican&display=swap" rel="stylesheet">
+<style>
+  /* Assuming Expo Arabic is a custom font, define it here */
+  @font-face {
+    font-family: 'Expo Arabic';
+    /* Add src urls for the font files */
+    font-weight: 300;
+  }
+  @font-face {
+    font-family: 'Expo Arabic';
+    /* Add src urls for the font files */
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'Expo Arabic';
+    /* Add src urls for the font files */
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: 'Expo Arabic';
+    /* Add src urls for the font files */
+    font-weight: 600;
+  }
+  @font-face {
+    font-family: 'Expo Arabic';
+    /* Add src urls for the font files */
+    font-weight: 700;
+  }
+</style>
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: #0e0b1f;
+  padding: 42px 64px;
+  border-radius: 0 0 100px 100px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1408px;
+  margin: 0 auto;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.logo-img {
+  width: 76px;
+  height: 71px;
+}
+.logo-text {
+  font-family: 'Norican', cursive;
+  font-size: 24px;
+  color: #fafaff;
+}
+.main-nav ul {
+  display: flex;
+  gap: 16px;
+}
+.main-nav a {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  color: #eef0f2;
+  padding: 12px 24px;
+  transition: color 0.3s;
+}
+.main-nav a:hover {
+  color: var(--color-gradient-end);
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.lang-btn {
+  background-color: #242b2f;
+  color: #eef0f2;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+}
+.theme-toggle {
+  background-color: #9456bf;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.theme-toggle img {
+  width: 30px;
+  height: 30px;
+}
+@media (max-width: 1200px) {
+  .main-nav { display: none; } /* Example: hide nav on smaller screens, replace with hamburger menu logic */
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+}
+.hero-content {
+  margin-bottom: 52px;
+}
+.hero-title {
+  font-family: 'Lora', serif;
+  font-weight: 500;
+  font-size: 64px;
+  color: #f1eafa;
+  margin-bottom: 4px;
+}
+.hero-title .gradient-text {
+  font-weight: 700;
+}
+.hero-subtitle {
+  font-family: 'Lora', serif;
+  font-weight: 500;
+  font-size: 48px;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+.hero-text {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 32px;
+  color: #908d9e;
+}
+.hero-gallery {
+  position: relative;
+  height: 600px; /* Approximate height to contain absolute elements */
+  max-width: 1536px;
+  margin: 0 auto;
+}
+.gallery-img {
+  position: absolute;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.img-1 { width: 250px; height: 283px; left: 17%; top: 255px; }
+.img-2 { width: 250px; height: 370px; left: 35%; top: 77px; }
+.img-3 { width: 250px; height: 314px; left: 55%; top: 167px; }
+.img-4 { width: 250px; height: 305px; right: 15%; top: 255px; }
+.customer-card {
+  position: absolute;
+  left: 5%;
+  top: 349px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.customer-icon { width: 219px; height: 96px; }
+.customer-info { display: none; } /* Info is inside the SVG */
+.portfolio-btn {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 60px;
+}
+@media (max-width: 1200px) {
+  .hero-gallery { display: none; } /* Hide complex gallery on smaller screens */
+}
+
+/* CSS for section section:clients */
+.clients-section {
+  background-color: #120e27;
+  padding: 32px 0;
+}
+.clients-logo-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.clients-logo-grid img {
+  height: 33px;
+  max-width: 120px;
+  object-fit: contain;
+}
+
+/* CSS for section section:about */
+.about-section { padding: 100px 0; }
+.about-us-grid { display: grid; grid-template-columns: 1fr 1.7fr; gap: 128px; align-items: center; margin-bottom: 128px; }
+.about-us-image img { width: 100%; border-radius: 20px; object-fit: cover; }
+.about-us-content { display: flex; flex-direction: column; gap: 48px; }
+.about-us-content .section-title-container { margin-bottom: 24px; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 90px; }
+.stat-item .stat-value { display: flex; align-items: center; gap: 16px; font-size: 36px; font-weight: 500; }
+.stat-item .stat-value img { width: 54px; height: 54px; }
+.stat-item .stat-label { font-size: 16px; color: #fff; text-align: center; margin-top: 16px; }
+.why-us-section { text-align: left; }
+.why-us-section .section-title { margin-bottom: 64px; }
+.why-us-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 44px; }
+.why-us-item { display: flex; gap: 18px; align-items: flex-start; }
+.why-us-item img { width: 54px; height: 54px; flex-shrink: 0; }
+.why-us-text h3 { font-size: 24px; font-weight: 500; color: #fff; margin-bottom: 25px; }
+.why-us-text p { font-size: 20px; font-weight: 300; color: var(--color-secondary-text); line-height: 1.2; }
+@media (max-width: 992px) {
+  .about-us-grid { grid-template-columns: 1fr; }
+}
+
+/* CSS for section section:services */
+.services-section { padding: 100px 0; }
+.services-intro { max-width: 757px; margin-bottom: 72px; display: flex; flex-direction: column; gap: 32px; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(550px, 1fr)); gap: 96px 127px; }
+.service-card { position: relative; padding-top: 42px; }
+.service-card-icon-wrapper { position: absolute; top: 0; left: 0; width: 84px; height: 84px; background: linear-gradient(134deg, #5565e3 0%, #aa32fa 129.68%); border-radius: 20px; display: flex; justify-content: center; align-items: center; }
+.service-card-icon { width: 32px; height: 32px; }
+.service-card-content { background-color: var(--color-surface-light); border-radius: 20px; padding: 48px; display: flex; flex-direction: row; gap: 32px; }
+.service-card-header { flex: 1; display: flex; flex-direction: column; gap: 48px; }
+.service-card-header h3 { font-size: 32px; font-weight: 500; color: var(--color-accent-text); }
+.service-card-header p { font-size: 20px; color: var(--color-secondary-text); line-height: 1.2; }
+.service-card-details { flex: 1; display: flex; flex-direction: column; gap: 16px; padding-top: 32px; }
+.service-card-details ul { display: flex; flex-direction: column; gap: 16px; }
+.service-card-details li { display: flex; align-items: center; gap: 8px; font-size: 20px; color: #aaa6bb; }
+.service-card-details li img { width: 22px; height: 22px; }
+.see-more { display: flex; align-items: center; gap: 12px; color: #d3ceec; font-size: 20px; font-weight: 500; margin-top: 24px; }
+.see-more img[alt="arrow down"] { transform: rotate(90deg); }
+.see-more img[alt="arrow up"] { transform: rotate(-90deg); }
+.btn-estimate { border: 1px solid var(--color-secondary-text); background: transparent; color: var(--color-secondary-text); font-size: 24px; padding: 10px; border-radius: 16px; align-self: flex-end; margin-top: auto; width: 100%; }
+@media (max-width: 1200px) {
+  .service-card-content { flex-direction: column; }
+}
+@media (max-width: 768px) {
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+/* CSS for section section:testimonials */
+.testimonials-section { padding: 100px 0; overflow: hidden; }
+.testimonials-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.testimonials-visual { position: relative; width: 870px; height: 636px; }
+.map-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 20px; object-fit: cover; }
+.avatar { position: absolute; border-radius: 50%; border: 4px solid #aaa6bb; }
+.avatar-1 { width: 74px; height: 74px; top: 188px; left: 64px; }
+.avatar-2 { width: 74px; height: 74px; top: 130px; right: 120px; }
+.avatar-3 { width: 74px; height: 74px; bottom: 139px; left: 122px; }
+.avatar-4 { width: 74px; height: 74px; bottom: 147px; right: 158px; }
+.stats-card { position: absolute; bottom: 61px; left: 50%; transform: translateX(-50%); background-color: #0e071e; border-radius: 20px; padding: 24px; width: 408px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; }
+.stats-card-row { display: flex; align-items: center; gap: 13px; }
+.stats-card-item { text-align: center; }
+.stats-card-label { font-size: 14px; font-weight: 700; color: var(--color-secondary-text); }
+.stats-card-value { font-family: 'Nunito', sans-serif; font-size: 24px; font-weight: 800; color: var(--color-accent-text); }
+.stats-card-divider { width: 4px; height: 24px; background-color: #fff; transform: rotate(90deg); }
+.stats-card-item-large .stats-card-title { font-size: 20px; font-weight: 500; color: var(--color-accent-text); display: block; }
+.stats-card-item-large .stats-card-subtitle { font-size: 14px; font-weight: 300; color: #aaa6bb; }
+.avatar-stack { display: flex; }
+.avatar-stack img { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--color-accent-text); margin-left: -8px; }
+.avatar-stack img:first-child { margin-left: 0; }
+.satisfied-customer-box { background-color: #292342; border-radius: 16px; padding: 10px; }
+.satisfied-customer-text { font-size: 12px; color: #b8b4cb; }
+.satisfied-customer-text strong { font-weight: 600; background: linear-gradient(128deg, #c375f2 0%, #6516c3 81.16%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.testimonials-content { display: flex; flex-direction: column; gap: 48px; }
+.testimonial-slider { display: flex; align-items: center; gap: 32px; margin-top: 64px; }
+.slider-arrow { background: transparent; border: none; cursor: pointer; }
+.slider-arrow img { width: 54px; height: 54px; }
+.slider-track-container { flex-grow: 1; overflow: hidden; }
+.slider-track { display: flex; gap: 32px; transition: transform 0.5s ease; }
+.testimonial-card { background-color: var(--color-surface-light); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 32px; min-width: 633px; box-sizing: border-box; }
+.testimonial-card p { font-size: 24px; color: #cbc6e0; line-height: 1.2; flex-grow: 1; }
+.quote-start { align-self: flex-start; }
+.quote-end { align-self: flex-end; }
+.author-info h4 { font-size: 20px; font-weight: 300; color: var(--color-secondary-text); }
+.author-info span { font-size: 14px; font-weight: 300; color: #aaa6bb; }
+@media (max-width: 1200px) {
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-visual { display: none; }
+}
+
+/* CSS for section section:contact */
+.contact-section { padding: 100px 0 0; position: relative; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: flex-start; }
+.contact-info { display: flex; flex-direction: column; gap: 64px; }
+.contact-info .section-subtitle, .contact-info .section-text { max-width: 642px; }
+.contact-details { display: flex; flex-direction: column; gap: 98px; }
+.contact-item { display: flex; gap: 16px; align-items: flex-start; }
+.contact-item img { width: 24px; height: 24px; }
+.contact-item h4 { font-size: 24px; font-weight: 400; color: var(--color-secondary-text); margin-bottom: 32px; }
+.contact-item p { font-size: 24px; font-weight: 500; color: var(--color-accent-text); }
+.contact-form { background-color: #0e071e; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 32px; }
+.form-row { display: flex; gap: 29px; }
+.form-group { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+.form-group label { font-size: 20px; color: #cbc6e0; }
+.input-wrapper { background-color: #181227; border-radius: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+.input-wrapper img { width: 24px; height: 24px; }
+.input-wrapper input, .input-wrapper select, .input-wrapper textarea { background: transparent; border: none; color: var(--color-secondary-text); font-family: var(--font-primary); font-size: 16px; width: 100%; }
+.input-wrapper input:focus, .input-wrapper select:focus, .input-wrapper textarea:focus { outline: none; }
+.input-wrapper select { appearance: none; -webkit-appearance: none; }
+.textarea-wrapper { align-items: flex-start; height: 115px; }
+.contact-form .btn { width: 100%; padding: 15px; }
+.map-container { margin-top: 128px; }
+.map-container img { width: 100%; height: auto; display: block; }
+@media (max-width: 992px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 64px; }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: rgba(26, 31, 62, 0.3);
+  padding: 42px 64px;
+  border-radius: 100px 100px 0 0;
+  margin-top: -100px; /* Overlap with map */
+  position: relative;
+  z-index: 10;
+}
+.footer-container {
+  max-width: 1408px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 221px;
+}
+.footer-about {
+  max-width: 459px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer-logo-text {
+  font-family: 'Expo Arabic', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #fafaff;
+}
+.footer-about p {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--color-secondary-text);
+  line-height: 1.8;
+}
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+.social-links img {
+  width: 32px;
+  height: 32px;
+}
+.social-icon-box {
+  border: 1.5px solid #706b80;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social-icon-box img {
+  width: 20px;
+  height: 20px;
+}
+.footer-links {
+  display: flex;
+  gap: 120px; /* Approximate from design */
+}
+.footer-column h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-accent-text);
+  margin-bottom: 32px;
+}
+.footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer-column a {
+  font-size: 16px;
+  color: var(--color-secondary-text);
+}
+@media (max-width: 1200px) {
+  .footer-container { flex-direction: column; gap: 64px; }
+  .footer-links { justify-content: space-between; width: 100%; gap: 32px; }
+}
+@media (max-width: 768px) {
+  .footer-links { flex-direction: column; }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="site-header" id="header">
+  <div class="header-container">
+    <a href="#" class="logo">
+      <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="SpotImpact Logo" class="logo-img">
+      <span class="logo-text">SpotImpact</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn">Arabic</button>
+      <button class="theme-toggle">
+        <img src="images/094cc3f8881b4d668037f29c0ecafee4af3167ee.png" alt="Toggle Theme">
+      </button>
+    </div>
+  </div>
+</header>
+<section class="hero-section" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Want your projects to <span class="gradient-text">Shine</span></h1>
+      <h2 class="hero-subtitle">Get on the fastest path to digital success with us!</h2>
+      <p class="hero-text">Ready to let your project speak for itself?</p>
+    </div>
+    <!--merged image-->
+    <div class="hero-gallery">
+      <div class="customer-card">
+        <img src="images/I227_939_227_927.svg" alt="Customer stats icon" class="customer-icon">
+        <div class="customer-info">
+          <span class="customer-count">2 K</span>
+          <span class="customer-label">Customer</span>
+        </div>
+      </div>
+      <img src="images/24af4c1ab1e9b33d8798fa487099665e11093797.png" alt="Portfolio image 1" class="gallery-img img-1">
+      <img src="images/I227_939_227_934.svg" alt="Portfolio image 2" class="gallery-img img-2">
+      <img src="images/62f3aa4be3fc6233b60b2ab7b673759b129c22b2.png" alt="Portfolio image 3" class="gallery-img img-3">
+      <img src="images/17e75ea26f3f6353cdcb01f220dfed7866b5492a.png" alt="Portfolio image 4" class="gallery-img img-4">
+      <a href="#" class="btn portfolio-btn">Portfolio</a>
+    </div>
+  </div>
+</section>
+<section class="clients-section">
+  <div class="container">
+    <div class="clients-logo-grid">
+      <img src="images/225_832.svg" alt="Unilever Logo">
+      <img src="images/225_836.svg" alt="Aramark Logo">
+      <img src="images/225_840.svg" alt="McDonald's Logo">
+      <img src="images/225_844.svg" alt="Yamaha Logo">
+      <img src="images/225_848.svg" alt="Pepsi Logo">
+      <img src="images/225_852.svg" alt="Marriot Logo">
+      <img src="images/225_856.svg" alt="Shell Logo">
+      <img src="images/225_860.svg" alt="Subway Logo">
+    </div>
+  </div>
+</section>
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-us-grid">
+      <div class="about-us-image">
+        <img src="images/17e75ea26f3f6353cdcb01f220dfed7866b5492a.png" alt="Team working in an office">
+      </div>
+      <div class="about-us-content">
+        <div class="section-title-container">
+          <div class="section-title-decorator"></div>
+          <h2 class="section-title">About US</h2>
+        </div>
+        <p class="section-subtitle">We love telling stories, but in our own way!</p>
+        <p class="section-text">Whether through a stylish website, visual content, or a smart marketing campaign... Our work always has an idea, a touch, and a soul.</p>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value"><img src="images/225_874.svg" alt="Team Icon"> <span class="gradient-text">45</span></div>
+            <p class="stat-label">Team Member</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value"><img src="images/225_880.svg" alt="Team Icon"> <span class="gradient-text">45</span></div>
+            <p class="stat-label">Team Member</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value"><img src="images/225_887.svg" alt="Team Icon"> <span class="gradient-text">45</span></div>
+            <p class="stat-label">Team Member</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value"><img src="images/225_893.svg" alt="Team Icon"> <span class="gradient-text">45</span></div>
+            <p class="stat-label">Team Member</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-us-section">
+      <h2 class="section-title">Why Us</h2>
+      <div class="why-us-grid">
+        <div class="why-us-item">
+          <img src="images/227_983.svg" alt="Brain icon">
+          <div class="why-us-text">
+            <h3>We understand you</h3>
+            <p>and we understand the market with all its fluctuations and trends.</p>
+          </div>
+        </div>
+        <div class="why-us-item">
+          <img src="images/227_1004.svg" alt="Search icon">
+          <div class="why-us-text">
+            <h3>We love the small details</h3>
+            <p>make a big difference in the outcome.</p>
+          </div>
+        </div>
+        <div class="why-us-item">
+          <img src="images/227_1019.svg" alt="Delivery time icon">
+          <div class="why-us-text">
+            <h3>Deliver quickly</h3>
+            <p>without sacrificing quality.</p>
+          </div>
+        </div>
+        <div class="why-us-item">
+          <img src="images/227_1021.svg" alt="Approved delivery icon">
+          <div class="why-us-text">
+            <h3>We deliver unforgettable ideas</h3>
+            <p>that leave an impact and make your name known.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="services-intro">
+      <div class="section-title-container">
+        <div class="section-title-decorator"></div>
+        <h2 class="section-title">Our Services</h2>
+      </div>
+      <p class="section-subtitle">We're here to make your digital journey easier, with thoughtful steps and outstanding results that leave an impact.</p>
+      <p class="section-text">We offer a comprehensive suite of digital services designed to help you stand out and grow in the market.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-card-icon-wrapper"><img src="images/I225_946_144_2143.svg" alt="Marketing Icon" class="service-card-icon"></div>
+        <div class="service-card-content">
+          <div class="service-card-header">
+            <h3>Marketing</h3>
+            <p>From social media to content management, We help you reach the right audience & achieve real results.</p>
+          </div>
+          <div class="service-card-details">
+            <ul>
+              <li><img src="images/I225_946_144_2127.svg" alt="checkmark"> Search Engine Marketing</li>
+              <li><img src="images/I225_946_144_2131.svg" alt="checkmark"> Social Media Marketing</li>
+              <li><img src="images/I225_946_144_2135.svg" alt="checkmark"> Paid Ads</li>
+            </ul>
+            <a href="#" class="see-more">See More <img src="images/I225_946_144_2138_144_1627.svg" alt="arrow down"></a>
+          </div>
+          <a href="#" class="btn-estimate">Get an Estimate</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon-wrapper"><img src="images/I225_947_144_2143_104_2977.svg" alt="UXUI Icon" class="service-card-icon"></div>
+        <div class="service-card-content">
+          <div class="service-card-header">
+            <h3>UXUI</h3>
+            <p>We design user experiences & interfaces that focus on ease of navigation, clarity of content, and quality of interaction.</p>
+          </div>
+          <div class="service-card-details">
+            <ul>
+              <li><img src="images/I225_947_144_2127.svg" alt="checkmark"> UXUI for websites</li>
+              <li><img src="images/I225_947_144_2131.svg" alt="checkmark"> Analysis of software projects</li>
+              <li><img src="images/I225_947_144_2135.svg" alt="checkmark"> UXUI for Systems</li>
+            </ul>
+            <a href="#" class="see-more">See Less <img src="images/I225_947_144_2138_144_1619.svg" alt="arrow up"></a>
+          </div>
+          <a href="#" class="btn-estimate">Get an Estimate</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon-wrapper"><img src="images/I225_949_144_2143.svg" alt="Media Production Icon" class="service-card-icon"></div>
+        <div class="service-card-content">
+          <div class="service-card-header">
+            <h3>Media Production</h3>
+            <p>We produce visual content that expresses your identity and captures attention from the first second.</p>
+          </div>
+          <div class="service-card-details">
+            <ul>
+              <li><img src="images/I225_949_144_2127.svg" alt="checkmark"> Graphics</li>
+              <li><img src="images/I225_949_144_2131.svg" alt="checkmark"> Motion graphics design</li>
+              <li><img src="images/I225_949_144_2135.svg" alt="checkmark"> Aerial photography</li>
+            </ul>
+            <a href="#" class="see-more">See More <img src="images/I225_949_144_2138_144_1627.svg" alt="arrow down"></a>
+          </div>
+          <a href="#" class="btn-estimate">Get an Estimate</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon-wrapper"><img src="images/I225_950_144_2143_104_6147.svg" alt="Development Icon" class="service-card-icon"></div>
+        <div class="service-card-content">
+          <div class="service-card-header">
+            <h3>Website & application development</h3>
+            <p>Use the latest technologies to make your website or application ready to compete from day one.</p>
+          </div>
+          <div class="service-card-details">
+            <ul>
+              <li><img src="images/I225_950_144_2127.svg" alt="checkmark"> Website programming</li>
+              <li><img src="images/I225_950_144_2131.svg" alt="checkmark"> Application programming</li>
+              <li><img src="images/I225_950_144_2135.svg" alt="checkmark"> systems programming</li>
+            </ul>
+            <a href="#" class="see-more">See More <img src="images/I225_950_144_2138_144_1627.svg" alt="arrow down"></a>
+          </div>
+          <a href="#" class="btn-estimate">Get an Estimate</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="testimonials-grid">
+      <!--merged image-->
+      <div class="testimonials-visual">
+        <img src="images/814a1f9a5e4876aef74355a49b213e1a25e4d7f3.png" alt="World map with customer locations" class="map-bg">
+        <img src="images/929ab3f2b5785f228b64488bbcb9b50f3bb98bfd.png" alt="Customer avatar" class="avatar avatar-1">
+        <img src="images/4bbbf9b51999bd16c708c7cb9428d3337f0210aa.png" alt="Customer avatar" class="avatar avatar-2">
+        <img src="images/05a9c07e6d208accd929830a295f85b29e9afb0c.png" alt="Customer avatar" class="avatar avatar-3">
+        <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="Customer avatar" class="avatar avatar-4">
+        <div class="stats-card">
+          <div class="stats-card-row">
+            <div class="stats-card-item">
+              <span class="stats-card-label">Done Projects</span>
+              <span class="stats-card-value">98</span>
+            </div>
+            <div class="stats-card-divider"></div>
+            <div class="stats-card-item-large">
+              <span class="stats-card-title">Customers around world</span>
+              <span class="stats-card-subtitle">Different projects done</span>
+            </div>
+          </div>
+          <div class="stats-card-row">
+            <div class="avatar-stack">
+              <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+              <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+              <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+              <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+            </div>
+            <div class="satisfied-customer-box">
+              <span class="satisfied-customer-text">more than <strong>2K</strong> Satisfied Customer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-content">
+        <div class="section-title-container">
+          <div class="section-title-decorator"></div>
+          <h2 class="section-title">Customer <span class="gradient-text">Opinion</span></h2>
+        </div>
+        <p class="section-subtitle">Our service speaks for us... but our customers' reviews say it all!</p>
+        <p class="section-text">Every experience we create leaves an impact, and our customers' reviews reflect our commitment to quality and professionalism.</p>
+      </div>
+    </div>
+    <div class="testimonial-slider">
+      <button class="slider-arrow prev"><img src="images/I225_984_198_1874.svg" alt="Previous"></button>
+      <div class="slider-track-container">
+        <div class="slider-track">
+          <div class="testimonial-card">
+            <img src="images/I225_984_198_1920.svg" class="quote-start" alt="quote">
+            <p>A distinguished team with the experience and knowledge to achieve ambitions in a unique, creative, and modern way, with a golden touch.</p>
+            <img src="images/I225_984_198_1923.svg" class="quote-end" alt="quote">
+            <div class="author-info">
+              <h4>Mohammed Al-Ghamdi</h4>
+              <span>Executive Director - Interact Com</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="images/I225_984_198_1880.svg" class="quote-start" alt="quote">
+            <p>Enthusiastic and energetic youth, coupled with knowledgeable management, are enough to perform miracles.</p>
+            <img src="images/I225_984_198_1883.svg" class="quote-end" alt="quote">
+            <div class="author-info">
+              <h4>Sultan Al-Malikiya</h4>
+              <span>Sultan Al-Malikiya - Media Vision</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-arrow next"><img src="images/I225_984_198_1876.svg" alt="Next"></button>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-title-container">
+          <div class="section-title-decorator"></div>
+          <h2 class="section-title">Contact Us</h2>
+        </div>
+        <p class="section-subtitle">Ready to get started? We're ready to listen.</p>
+        <p class="section-text">Every great idea starts with a step... and your first step starts here!</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <img src="images/I225_987_104_3273.svg" alt="Location icon">
+            <div>
+              <h4>Address</h4>
+              <p>Jeddah, Hail Street, Hail Plaza</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <img src="images/I225_992_104_2220.svg" alt="Email icon">
+            <div>
+              <h4>Email</h4>
+              <p>info@spotimpact.co</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <img src="images/I225_997_104_4145.svg" alt="Phone icon">
+            <div>
+              <h4>Phone Number</h4>
+              <p>+966 560 038 560</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <div class="input-wrapper">
+              <img src="images/I271_1478_104_2107.svg" alt="">
+              <input type="text" id="name" placeholder="Your name">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <div class="input-wrapper">
+              <img src="images/I271_1484_104_2220.svg" alt="">
+              <input type="email" id="email" placeholder="Enter email">
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <div class="input-wrapper">
+            <img src="images/I271_1490_104_7313.svg" alt="">
+            <input type="text" id="subject" placeholder="Write your subject">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="service-kind">Service kind</label>
+          <div class="input-wrapper">
+            <img src="images/I271_1765_104_7170.svg" alt="">
+            <select id="service-kind"><option>Choose service kind</option></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="sub-service">Sub Service</label>
+          <div class="input-wrapper">
+            <img src="images/I271_1911_104_7039.svg" alt="">
+            <select id="sub-service"><option>Select the Subservice</option></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Messages *</label>
+          <div class="input-wrapper textarea-wrapper">
+            <img src="images/I271_1502_104_6335.svg" alt="">
+            <textarea id="message" placeholder="Write your subject" rows="4"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </div>
+  <div class="map-container">
+    <img src="images/7a7c0604cfb6ff57f673922c74c2159ba19f6087.png" alt="Location map">
+  </div>
+</section>
+<footer class="site-footer" id="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <a href="#" class="logo">
+        <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="SpotImpact Logo" class="logo-img">
+        <span class="footer-logo-text">SpotImpact</span>
+      </a>
+      <p>We don't just offer services, we offer a complete experience that will make your project stand out in the market with confidence.</p>
+      <div class="social-links">
+        <a href="#"><img src="images/I270_1437_104_5673.svg" alt="Instagram"></a>
+        <a href="#" class="social-icon-box"><img src="images/270_1432.svg" alt="Facebook"></a>
+        <a href="#"><img src="images/270_1453.svg" alt="Twitter"></a>
+        <a href="#"><img src="images/270_1458.svg" alt="WhatsApp"></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Hiring</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

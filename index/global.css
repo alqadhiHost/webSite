@@ -1,0 +1,153 @@
+:root {
+    --bg-color: #090212;
+    --text-light: #f1eafa;
+    --text-medium: #b8b4cb;
+    --text-dark: #aaa6bb;
+    --primary-grad: linear-gradient(131deg, #5565e3 0%, #aa32fa 128.7%);
+    --card-bg: rgba(26, 31, 62, 0.3);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-light);
+    font-family: 'Cairo', 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+    overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+section {
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    overflow: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, span, li, button {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.section-title {
+    color: #f1eafa;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 77px;
+    text-align: right;
+}
+
+.section-subtitle {
+    color: #d6d1eb;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 43px;
+    text-align: right;
+}
+
+.section-description {
+    color: #b8b4cb;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    text-align: right;
+}
+
+.gradient-btn {
+    background: var(--primary-grad);
+    border-radius: 20px;
+    padding: 10px 24px;
+    color: #ffffff;
+    font-family: 'Nunito', sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    text-align: center;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.decorative-blur {
+    position: absolute;
+    border-radius: 558px;
+    z-index: -1;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+    .section-title {
+        font-size: 48px;
+    }
+    .section-subtitle {
+        font-size: 28px;
+    }
+    .section-description {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+    section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    .section-title {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+    .section-subtitle {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+    .section-description {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+}

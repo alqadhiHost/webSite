@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+<title>Services</title>
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:services */
+.services-section {
+    padding: 120px 0;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 176px 128px;
+  }
+
+  .service-card {
+    position: relative;
+    background-color: rgba(26, 31, 62, 0.3);
+    border-radius: 20px;
+    padding: 48px 96px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-card__icon-wrapper {
+    position: absolute;
+    top: -42px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 84px;
+    height: 84px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #995cbe 0%, #6516c3 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .service-card__icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .service-card__content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 24px;
+    margin-top: 32px; /* Space for icon */
+  }
+
+  .service-card__title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1.2;
+    color: #e4dffa;
+    text-align: center;
+    margin: 0;
+  }
+
+  .service-card__description {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #b8b4cb;
+    margin: 0;
+    flex-grow: 1;
+  }
+
+  .service-card__features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .service-card__feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #aaa6bb;
+  }
+
+  .service-card__feature-item img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .service-card__see-less {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #d3ceec;
+    text-decoration: none;
+    margin-top: 8px; /* 32px gap from list - 24px content gap */
+  }
+
+  .service-card__see-less img {
+    width: 16px;
+    height: 16px;
+    transform: rotate(-90deg);
+  }
+
+  .service-card__cta-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #5a5666;
+    border-radius: 16px;
+    background-color: transparent;
+    text-decoration: none;
+    margin-top: 24px; /* 48px gap from see-less - 24px content gap */
+    cursor: pointer;
+    width: 100%;
+  }
+
+  .service-card__cta-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.2;
+    background: linear-gradient(125deg, #d575f2 0%, #6516c3 172.95%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  @media (max-width: 1200px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+      gap: 120px;
+    }
+    .service-card {
+      padding: 48px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .services-section {
+      padding: 80px 0;
+    }
+    .services-grid {
+      gap: 100px;
+    }
+    .service-card {
+      padding: 32px 24px;
+    }
+    .service-card__content {
+      margin-top: 24px;
+    }
+    .service-card__title {
+      font-size: 28px;
+    }
+    .service-card__description,
+    .service-card__feature-item,
+    .service-card__see-less {
+      font-size: 18px;
+    }
+    .service-card__cta-text {
+      font-size: 20px;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="services" class="services-section">
+  <div class="container">
+    <div class="services-grid">
+      <article class="service-card">
+        <!--merged image-->
+        <div class="service-card__icon-wrapper">
+          <img src="images/I93_1075_100_1446_104_2977.svg" alt="UXUI Icon" class="service-card__icon">
+        </div>
+        <div class="service-card__content">
+          <h2 class="service-card__title">UXUI</h2>
+          <p class="service-card__description">We design user experiences and interfaces that focus on ease of navigation, clarity of content, and quality of interaction.</p>
+          <ul class="service-card__features-list">
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_803.svg" alt="Checkmark">
+              <span>UXUI for websites</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_807.svg" alt="Checkmark">
+              <span>Analysis of software projects</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_811.svg" alt="Checkmark">
+              <span>Visual identity design</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_814_88_688.svg" alt="Checkmark">
+              <span>Covering events and conferences</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_814_88_693.svg" alt="Checkmark">
+              <span>Aerial photography</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_1075_93_814_88_697.svg" alt="Checkmark">
+              <span>Wedding photography</span>
+            </li>
+          </ul>
+          <a href="#" class="service-card__see-less">
+            See Less
+            <img src="images/I93_1075_93_814_87_669.svg" alt="Arrow up">
+          </a>
+          <a href="#" class="service-card__cta-button">
+            <span class="service-card__cta-text">Get an Estimate</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <!--merged image-->
+        <div class="service-card__icon-wrapper">
+          <img src="images/I93_875_100_1446.svg" alt="Media Production Icon" class="service-card__icon">
+        </div>
+        <div class="service-card__content">
+          <h2 class="service-card__title">Media production</h2>
+          <p class="service-card__description">We produce visual content that expresses your identity and captures attention from the first second.</p>
+          <ul class="service-card__features-list">
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_803.svg" alt="Checkmark">
+              <span>Graphics</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_807.svg" alt="Checkmark">
+              <span>Motion graphics design</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_811.svg" alt="Checkmark">
+              <span>Photography and film production</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_814_88_688.svg" alt="Checkmark">
+              <span>Covering events and conferences</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_814_88_693.svg" alt="Checkmark">
+              <span>Aerial photography</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I93_875_93_814_88_697.svg" alt="Checkmark">
+              <span>Wedding photography</span>
+            </li>
+          </ul>
+          <a href="#" class="service-card__see-less">
+            See Less
+            <img src="images/I93_875_93_814_87_669.svg" alt="Arrow up">
+          </a>
+          <a href="#" class="service-card__cta-button">
+            <span class="service-card__cta-text">Get an Estimate</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <!--merged image-->
+        <div class="service-card__icon-wrapper">
+          <img src="images/I104_9141_100_1446_104_6147.svg" alt="Development Icon" class="service-card__icon">
+        </div>
+        <div class="service-card__content">
+          <h2 class="service-card__title">Website & application development</h2>
+          <p class="service-card__description">Use the latest technologies to make your website or application ready to compete from day one.</p>
+          <ul class="service-card__features-list">
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_803.svg" alt="Checkmark">
+              <span>Website programming</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_807.svg" alt="Checkmark">
+              <span>Application programming</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_811.svg" alt="Checkmark">
+              <span>systems programming</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_814_88_688.svg" alt="Checkmark">
+              <span>Covering events and conferences</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_814_88_693.svg" alt="Checkmark">
+              <span>Aerial photography</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I104_9141_93_814_88_697.svg" alt="Checkmark">
+              <span>Wedding photography</span>
+            </li>
+          </ul>
+          <a href="#" class="service-card__see-less">
+            See Less
+            <img src="images/I104_9141_93_814_87_669.svg" alt="Arrow up">
+          </a>
+          <a href="#" class="service-card__cta-button">
+            <span class="service-card__cta-text">Get an Estimate</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <!--merged image-->
+        <div class="service-card__icon-wrapper">
+          <img src="images/I113_356_100_1446_104_2977.svg" alt="Marketing Icon" class="service-card__icon">
+        </div>
+        <div class="service-card__content">
+          <h2 class="service-card__title">Marketing</h2>
+          <p class="service-card__description">From social media to content management, help you reach your right audience, let your brand tell its story, & achieve tangible results.</p>
+          <ul class="service-card__features-list">
+            <li class="service-card__feature-item">
+              <img src="images/I113_356_93_803.svg" alt="Checkmark">
+              <span>Search Engine Marketing</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I113_356_93_807.svg" alt="Checkmark">
+              <span>Social Media Marketing</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I113_356_93_811.svg" alt="Checkmark">
+              <span>Paid Ads</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I113_356_93_814_88_688.svg" alt="Checkmark">
+              <span>Email marketing</span>
+            </li>
+            <li class="service-card__feature-item">
+              <img src="images/I113_356_93_814_88_693.svg" alt="Checkmark">
+              <span>Graphics</span>
+            </li>
+          </ul>
+          <a href="#" class="service-card__see-less">
+            See Less
+            <img src="images/I113_356_93_814_87_669.svg" alt="Arrow up">
+          </a>
+          <a href="#" class="service-card__cta-button">
+            <span class="service-card__cta-text">Get an Estimate</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</body>
+</html>

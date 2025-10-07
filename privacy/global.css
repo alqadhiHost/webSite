@@ -1,0 +1,112 @@
+:root {
+  --color-background: #090212;
+  --color-text-primary: #cbc6e0;
+  --color-text-secondary: #aaa6bb;
+  --color-text-tertiary: #908d9e;
+  --color-text-muted: #706b80;
+  --color-text-highlight: #d6d1eb;
+  --color-text-link: #b8b4cb;
+  --color-text-footer-header: #e4dffa;
+  --color-text-logo: #fafaff;
+  --footer-bg: rgba(26, 31, 62, 0.3);
+  --blur-1: #341b68;
+  --blur-2: #3c3180;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-secondary);
+  font-family: 'Tajawal', sans-serif;
+  margin: 0;
+  direction: rtl;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.page-wrapper {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.background-effects {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.blur-effect {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.5;
+}
+
+.blur-effect-1 {
+  background-color: var(--blur-1);
+  width: 301px;
+  height: 301px;
+  top: 0;
+  left: -77px;
+  filter: blur(250px);
+}
+
+.blur-effect-2 {
+  background-color: var(--blur-2);
+  width: 462px;
+  height: 523px;
+  top: 1884px;
+  left: 1661px;
+  filter: blur(500px);
+}
+
+.blur-effect-3 {
+  background-color: var(--blur-1);
+  width: 177px;
+  height: 165px;
+  top: 2085px;
+  left: 1846px;
+  filter: blur(200px);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1408px;
+  margin: 0 auto;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1440px) {
+  .background-effects {
+    display: none; /* Hide complex background effects on smaller screens for performance */
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+}

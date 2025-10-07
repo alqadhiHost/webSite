@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.page-header-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.page-header-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 626px;
+  justify-content: flex-start;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb-arrow {
+  width: 28px;
+  height: 28px;
+}
+
+.header-title {
+  font-size: 64px;
+  font-weight: 500;
+  margin: 0;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+}
+
+.header-description {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  line-height: 1.2;
+  text-align: center;
+  max-width: 464px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .header-title {
+    font-size: 48px;
+  }
+
+  .breadcrumb {
+    font-size: 20px;
+  }
+}
+
+/* CSS for section section:policy */
+.policy-section .container {
+  display: flex;
+  gap: 48px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+.policy-nav {
+  flex: 0 0 375px;
+}
+
+.policy-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.policy-nav a {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--color-text-link);
+  transition: color 0.3s ease;
+}
+
+.policy-nav a:hover,
+.policy-nav a.active {
+  color: var(--color-text-primary);
+}
+
+.policy-nav img {
+  width: 1px;
+  height: 38px;
+}
+
+.policy-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 96px;
+}
+
+.policy-article {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.policy-title {
+  font-size: 36px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  padding-left: 20px;
+}
+
+.policy-list li {
+  position: relative;
+}
+
+.policy-list li::before {
+  content: '·';
+  position: absolute;
+  left: -20px;
+  font-weight: bold;
+}
+
+@media (max-width: 1200px) {
+  .policy-section .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .policy-nav {
+    flex: 0 0 auto;
+    width: 100%;
+    padding-bottom: 48px;
+    border-bottom: 1px solid var(--color-text-link);
+  }
+  .policy-nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 48px;
+  }
+  .policy-nav a {
+    font-size: 18px;
+  }
+  .policy-nav img {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .policy-title {
+    font-size: 28px;
+  }
+  .policy-list {
+    font-size: 18px;
+  }
+  .policy-content {
+    gap: 64px;
+  }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: var(--color-footer-bg);
+  padding-top: 42px;
+  padding-bottom: 42px;
+  border-radius: 100px 100px 0 0;
+  margin-top: 128px;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand {
+  max-width: 459px;
+  gap: 32px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  width: 76px;
+  height: 71px;
+}
+
+.logo-text {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fafaff;
+}
+
+.footer-description {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 30px;
+  color: #b8b4cb;
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.social-icon-bordered {
+  border: 1.5px solid var(--color-text-link);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.social-icon-bordered img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-links-group {
+  display: flex;
+  gap: 100px;
+  padding-top: 13px;
+}
+
+.footer-col h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-text-accent);
+  margin: 0 0 12px 0;
+  padding: 12px;
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-col li a {
+  font-size: 16px;
+  font-weight: 400;
+  color: #b8b4cb;
+  padding: 12px;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+.footer-col li a:hover {
+  color: var(--color-text-accent);
+}
+
+@media (max-width: 1200px) {
+  .site-footer .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-brand {
+    align-items: center;
+  }
+  .social-links {
+    justify-content: center;
+  }
+  .footer-links-group {
+    width: 100%;
+    justify-content: space-around;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    border-radius: 50px 50px 0 0;
+  }
+  .footer-links-group {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+  .footer-col {
+    align-items: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="page-header-section">
+  <div class="container">
+    <div class="background-blur"></div>
+    <div class="header-content">
+      <nav class="breadcrumb">
+        <a href="#">Home</a>
+        <img src="images/354_1384.svg" alt="arrow icon" class="breadcrumb-arrow">
+      </nav>
+      <h1 class="header-title">Privacy Policy</h1>
+    </div>
+    <p class="header-description">At Spot Imapct, we value your privacy and are committed to protecting your personal data. This policy explains how we collect, use, and safeguard your information when you visit our website or use our services.</p>
+  </div>
+</header>
+<section id="section-policy" class="policy-section">
+  <div class="container">
+    <aside class="policy-nav">
+      <nav>
+        <ul>
+          <li><a href="#info-collect"><img src="images/I349_1587_330_5836_330_5779.svg" alt="">Information We Collect</a></li>
+          <li><a href="#how-we-use"><img src="images/I349_1587_330_5837_330_5779.svg" alt="">How We Use Your Information</a></li>
+          <li><a href="#data-protection"><img src="images/I349_1587_330_5838_330_5779.svg" alt="">Data Protection</a></li>
+          <li><a href="#info-sharing"><img src="images/I349_1587_330_5839_330_5779.svg" alt="">Information Sharing</a></li>
+          <li><a href="#your-rights"><img src="images/I349_1587_330_5840_330_5779.svg" alt="">Your Rights</a></li>
+          <li><a href="#updates"><img src="images/I349_1587_330_5841_330_5779.svg" alt="">Updates</a></li>
+          <li><a href="#contact-us"><img src="images/I349_1587_330_5842_330_5779.svg" alt="">Contact Us</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <main class="policy-content">
+      <article id="info-collect" class="policy-article">
+        <h2 class="policy-title">Information We Collect</h2>
+        <ul class="policy-list">
+          <li>Contact details such as your name, email address, and phone number.</li>
+          <li>Usage data such as the pages you visit and the time you spend on the site.</li>
+          <li>Cookies to enhance your browsing experience.</li>
+        </ul>
+      </article>
+      <article id="how-we-use" class="policy-article">
+        <h2 class="policy-title">How We Use Your Information</h2>
+        <ul class="policy-list">
+          <li>To provide our services (UX/UI design, website and app development, digital marketing, media production).</li>
+          <li>To communicate with you about your inquiries or requests.</li>
+          <li>To improve our services and website user experience.</li>
+        </ul>
+      </article>
+      <article id="data-protection" class="policy-article">
+        <h2 class="policy-title">Data Protection</h2>
+        <ul class="policy-list">
+          <li>We use advanced security technologies to protect your personal information from unauthorized access or misuse.</li>
+        </ul>
+      </article>
+      <article id="info-sharing" class="policy-article">
+        <h2 class="policy-title">Information Sharing</h2>
+        <ul class="policy-list">
+          <li>We do not share your personal data with third parties unless necessary to deliver a service, with your consent, or if required by law.</li>
+        </ul>
+      </article>
+      <article id="your-rights" class="policy-article">
+        <h2 class="policy-title">Your Rights</h2>
+        <ul class="policy-list">
+          <li>You have the right to access, edit, or delete your personal data at any time , just contact us.</li>
+        </ul>
+      </article>
+      <article id="updates" class="policy-article">
+        <h2 class="policy-title">Updates</h2>
+        <ul class="policy-list">
+          <li>We may update this policy from time to time. All changes will be posted on this page.</li>
+        </ul>
+      </article>
+      <article id="contact-us" class="policy-article">
+        <h2 class="policy-title">Contact Us</h2>
+        <ul class="policy-list">
+          <li>+966 560 038 560</li>
+          <li>info@spotimpact.co</li>
+        </ul>
+      </article>
+    </main>
+  </div>
+</section>
+<footer id="section-footer" class="site-footer">
+  <div class="container">
+    <div class="footer-col footer-brand">
+      <div class="logo">
+        <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="SpotImpact logo" class="logo-img">
+        <span class="logo-text">SpotImpact</span>
+      </div>
+      <p class="footer-description">We don't just offer services, we offer a complete experience that will make your project stand out in the market with confidence.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><img src="images/I351_1665_104_5673.svg" alt="Instagram"></a>
+        <a href="#" aria-label="Facebook" class="social-icon-bordered"><img src="images/351_1667.svg" alt="Facebook"></a>
+        <a href="#" aria-label="Twitter"><img src="images/351_1668.svg" alt="Twitter"></a>
+        <a href="#" aria-label="WhatsApp"><img src="images/351_1670.svg" alt="WhatsApp"></a>
+      </div>
+    </div>
+    <div class="footer-links-group">
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Hiring</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#section-policy">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

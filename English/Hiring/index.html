@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiring - SpotImpact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:hiring */
+.hiring-section {
+        padding-top: 100px;
+        padding-bottom: 128px;
+    }
+    .hiring-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        margin-bottom: 32px;
+        text-align: center;
+    }
+    .breadcrumb {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        font-size: 24px;
+        font-weight: 500;
+        color: var(--text-muted);
+    }
+    .breadcrumb-arrow {
+        width: 28px;
+        height: 28px;
+    }
+    .hiring-title {
+        font-size: 64px;
+        font-weight: 500;
+        background: var(--gradient-text);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+    }
+    .hiring-subtitle {
+        font-size: 16px;
+        font-weight: 500;
+        color: #aaa6bb;
+        max-width: 414px;
+        line-height: 1.2;
+    }
+    .form-container {
+        background-color: var(--bg-secondary);
+        border-radius: 20px;
+        padding: 48px;
+        position: relative;
+        overflow: hidden;
+    }
+    .blur-shape {
+        position: absolute;
+        border-radius: 50%;
+        z-index: 0;
+    }
+    .shape-1 {
+        width: 187px;
+        height: 187px;
+        background-color: #341b68;
+        filter: blur(400px);
+        top: 0;
+        left: 354px;
+    }
+    .shape-2 {
+        width: 598px;
+        height: 598px;
+        background-color: #3c3180;
+        filter: blur(700px);
+        top: 560px;
+        left: 956px;
+    }
+    .shape-3 {
+        width: 279px;
+        height: 279px;
+        background-color: #341b68;
+        filter: blur(300px);
+        top: 689px;
+        right: -30px;
+    }
+    .hiring-form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 68px;
+        position: relative;
+        z-index: 1;
+    }
+    .form-column-left, .form-column-right {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .form-group label {
+        font-size: 20px;
+        font-weight: 400;
+        color: var(--text-secondary);
+    }
+    .input-wrapper, .textarea-wrapper {
+        background-color: var(--bg-input);
+        border-radius: 16px;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+    .input-wrapper input, .textarea-wrapper textarea, .input-wrapper select {
+        background: none;
+        border: none;
+        outline: none;
+        color: var(--text-placeholder);
+        font-size: 18px;
+        font-weight: 300;
+        width: 100%;
+    }
+    .input-wrapper input::placeholder, .textarea-wrapper textarea::placeholder {
+        color: var(--text-placeholder);
+    }
+    .input-wrapper.dropdown {
+        position: relative;
+    }
+    .input-wrapper.dropdown select {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        cursor: pointer;
+    }
+    .input-wrapper.dropdown::after {
+        content: '';
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%) rotate(90deg);
+        width: 17px;
+        height: 17px;
+        background-image: url('images/396_1816.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+        pointer-events: none;
+    }
+    .phone-input .dropdown-arrow {
+        transform: rotate(90deg);
+    }
+    .form-row {
+        display: flex;
+        gap: 29px;
+    }
+    .form-row .form-group {
+        flex: 1;
+    }
+    .radio-group {
+        display: flex;
+        align-items: center;
+        gap: 48px;
+        padding-top: 16px;
+    }
+    .radio-option {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        cursor: pointer;
+    }
+    .radio-option input[type="radio"] {
+        -webkit-appearance: none;
+        appearance: none;
+        background-color: var(--bg-input);
+        margin: 0;
+        font: inherit;
+        color: currentColor;
+        width: 24px;
+        height: 24px;
+        border: 1px solid #5a5666;
+        border-radius: 50%;
+        transform: translateY(-0.075em);
+        display: grid;
+        place-content: center;
+        cursor: pointer;
+    }
+    .radio-option input[type="radio"]::before {
+        content: "";
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        transform: scale(0);
+        transition: 120ms transform ease-in-out;
+        background-color: var(--gradient-primary);
+        background: var(--gradient-primary);
+    }
+    .radio-option input[type="radio"]:checked::before {
+        transform: scale(1);
+    }
+    .radio-option label {
+        font-size: 20px;
+        color: var(--text-secondary);
+    }
+    .merged-icon {
+        position: relative;
+        width: 24px;
+        height: 24px;
+    }
+    .illustration-container {
+        position: relative;
+        width: 598px;
+        height: 598px;
+        margin: -100px auto 0;
+    }
+    .textarea-wrapper {
+        align-items: flex-start;
+        padding: 24px;
+    }
+    .textarea-wrapper textarea {
+        resize: vertical;
+        min-height: 142px;
+    }
+    .upload-btn {
+        background-color: var(--bg-input);
+        border-radius: 16px;
+        padding: 17px 37px;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        cursor: pointer;
+        font-size: 16px;
+        color: var(--text-secondary);
+        width: fit-content;
+    }
+    .upload-btn img {
+        transform: rotate(180deg);
+    }
+    .submit-btn {
+        background: var(--gradient-primary);
+        border-radius: 20px;
+        padding: 15px;
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        width: 100%;
+        text-align: center;
+        margin-top: auto;
+    }
+
+    @media (max-width: 1200px) {
+        .hiring-form {
+            grid-template-columns: 1fr;
+        }
+        .illustration-container {
+            display: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .hiring-section {
+            padding-top: 60px;
+            padding-bottom: 60px;
+        }
+        .page-container {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .form-container {
+            padding: 24px;
+        }
+        .form-row {
+            flex-direction: column;
+        }
+        .hiring-title {
+            font-size: 48px;
+        }
+        .radio-group {
+            gap: 24px;
+        }
+    }
+
+/* CSS for section section:footer */
+.site-footer {
+        background-color: rgba(26, 31, 62, 0.3);
+        border-radius: 100px 100px 0 0;
+        padding-top: 42px;
+        padding-bottom: 42px;
+    }
+    .footer-grid {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+    .footer-about {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        max-width: 459px;
+        flex-basis: 459px;
+        flex-grow: 1;
+    }
+    .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .footer-logo img {
+        width: 76px;
+        height: 71px;
+    }
+    .footer-logo h2 {
+        color: #fafaff;
+        font-family: 'Expo Arabic', sans-serif;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 72px;
+    }
+    .footer-description {
+        color: var(--text-placeholder);
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 30px;
+    }
+    .social-links {
+        display: flex;
+        align-items: center;
+        gap: 48px;
+    }
+    .social-links a {
+        display: inline-block;
+    }
+    .social-icon-box {
+        border: 1.5px solid #706b80;
+        border-radius: 100px;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .social-icon-box img {
+        width: 20px;
+        height: 20px;
+    }
+    .footer-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 13px;
+    }
+    .footer-nav h4 {
+        color: var(--text-primary);
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
+    .footer-nav ul li {
+        padding: 12px 0;
+    }
+    .footer-nav a {
+        color: var(--text-placeholder);
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    @media (max-width: 1024px) {
+        .footer-grid {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .footer-about {
+            align-items: center;
+        }
+        .footer-nav {
+            align-items: center;
+        }
+    }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="hiring" class="hiring-section">
+    <div class="page-container">
+        <header class="hiring-header">
+            <div class="breadcrumb">
+                <span class="breadcrumb-item">Home</span>
+                <img src="images/356_1960.svg" alt=">" class="breadcrumb-arrow">
+            </div>
+            <h1 class="hiring-title">Hiring</h1>
+            <p class="hiring-subtitle">We're not just looking for employees… we're looking for success partners! , If you have a creative mind and a passionate heart , then you belong with us.</p>
+        </header>
+
+        <div class="form-container">
+            <div class="blur-shape shape-1"></div>
+            <div class="blur-shape shape-2"></div>
+            <div class="blur-shape shape-3"></div>
+            
+            <form class="hiring-form">
+                <div class="form-column-left">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <div class="input-wrapper">
+                            <img src="images/I396_1794_104_2107.svg" alt="profile icon">
+                            <input type="text" id="name" placeholder="Your name">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <div class="input-wrapper">
+                            <img src="images/I396_1672_104_2220.svg" alt="email icon">
+                            <input type="email" id="email" placeholder="Enter email">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="address">Address *</label>
+                            <div class="input-wrapper">
+                                <img src="images/I396_1807_104_3273.svg" alt="location icon">
+                                <input type="text" id="address" placeholder="Enter your address">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <div class="input-wrapper dropdown">
+                                <img src="images/I396_1814_104_3219.svg" alt="global icon">
+                                <select id="city">
+                                    <option>Choose your city</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <div class="input-wrapper phone-input">
+                                <img src="images/396_1824.svg" alt="country flag">
+                                <img src="images/396_1835.svg" alt="dropdown arrow" class="dropdown-arrow">
+                                <input type="tel" id="phone" placeholder="+966">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="birthday">Birthday Date *</label>
+                            <div class="input-wrapper">
+                                <img src="images/I396_1843_104_4934.svg" alt="calendar icon">
+                                <input type="text" id="birthday" placeholder="Your birthday" onfocus="(this.type='date')">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Are you a university graduate? *</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="grad-yes" name="graduate">
+                                <label for="grad-yes">Yes</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="grad-no" name="graduate">
+                                <label for="grad-no">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="position">The position you want to apply for</label>
+                        <div class="input-wrapper">
+                            <img src="images/I396_1859_104_7170.svg" alt="position icon">
+                            <input type="text" id="position" placeholder="Choose the position">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="goals">What are your career goals in the field you have chosen?</label>
+                        <div class="input-wrapper">
+                            <!--merged image-->
+                            <div class="merged-icon">
+                                <img src="images/I396_1866_104_2334.svg" alt="" style="position: absolute; top: 2px; left: 1px;">
+                                <img src="${ASSET-PATH}/I396_1866_104_2335.svg" alt="" style="position: absolute; top: 9.5px; left: 6px;">
+                            </div>
+                            <input type="text" id="goals" placeholder="Write them her ..">
+                        </div>
+                    </div>
+                </div>
+                <div class="form-column-right">
+                    <!--merged image-->
+                    <div class="illustration-container">
+                        <img src="images/393_4063.svg" alt="illustration background" style="position: absolute; top: 47.84px; left: 30.5px; width: 522.16px; height: 521.66px;">
+                        <img src="images/393_4232.svg" alt="illustration hand" style="position: absolute; top: 18.31px; left: 280.43px; width: 132.49px; height: 204.3px;">
+                        <img src="images/393_4253.svg" alt="illustration character" style="position: absolute; top: 93.44px; left: 83.56px; width: 192.18px; height: 477.34px;">
+                        <img src="images/393_4331.svg" alt="illustration character" style="position: absolute; top: 129.77px; left: 341.72px; width: 161.61px; height: 390.81px;">
+                        <img src="images/393_4411.svg" alt="illustration character" style="position: absolute; top: 190.46px; left: 213.8px; width: 214.42px; height: 383.06px;">
+                        <img src="images/393_4490.svg" alt="illustration floor" style="position: absolute; top: 569.45px; left: 36.81px; width: 536.33px; height: 0.62px;">
+                        <img src="images/393_4492.svg" alt="illustration speech bubble" style="position: absolute; top: 61.86px; left: 187.08px; width: 63.24px; height: 65.04px;">
+                        <img src="images/393_4496.svg" alt="illustration desk" style="position: absolute; top: 376.01px; left: 102.65px; width: 417.92px; height: 193.75px;">
+                    </div>
+                    <div class="form-group">
+                        <label for="share">Is there anything else you'd like to share about yourself or why you believe you're a good fit for this position? *</label>
+                        <div class="textarea-wrapper">
+                            <img src="images/I393_3969_104_6335.svg" alt="note icon">
+                            <textarea id="share" placeholder="Write your message here .." rows="5"></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cv">Upload CV *</label>
+                        <label for="cv-upload" class="upload-btn">
+                            <img src="images/396_1912.svg" alt="folder icon">
+                            <span>Brows Files</span>
+                        </label>
+                        <input type="file" id="cv-upload" class="visually-hidden">
+                    </div>
+                    <button type="submit" class="submit-btn">Send</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+<section id="footer">
+    <footer class="site-footer">
+        <div class="page-container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="footer-logo">
+                    <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="SpotImpact Logo">
+                    <h2>SpotImpact</h2>
+                </a>
+                <p class="footer-description">We don't just offer services, we offer a complete experience that will make your project stand out in the market with confidence.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <img src="images/I356_1920_104_5673.svg" alt="Instagram">
+                    </a>
+                    <a href="#" aria-label="Facebook" class="social-icon-box">
+                        <img src="images/356_1922.svg" alt="Facebook">
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <img src="images/356_1923.svg" alt="Twitter">
+                    </a>
+                    <a href="#" aria-label="WhatsApp">
+                        <img src="images/356_1925.svg" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+            <nav class="footer-nav">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#hiring">Hiring</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-nav">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-nav">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</section>
+</body>
+</html>

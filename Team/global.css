@@ -1,0 +1,73 @@
+:root {
+  --color-background: #090212;
+  --color-primary-gradient: linear-gradient(149deg, #5565e3 0%, #aa32fa 144.82%);
+  --color-text-primary: #e4dffa;
+  --color-text-secondary: #cbc6e0;
+  --color-text-muted: #aaa6bb;
+  --color-text-subtle: #908d9e;
+  --color-text-darker: #b8b4cb;
+  --color-card-bg-1: #120e27;
+  --color-card-bg-2: #191627;
+  --color-card-bg-3: #0e0b1f;
+  --color-accent: #4c3cac;
+  --color-footer-bg: rgba(26, 31, 62, 0.3);
+  --font-family-main: 'Tajawal', 'Expo Arabic', sans-serif;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-main);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1536px;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 32px;
+  }
+  main {
+    gap: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+  main {
+    gap: 60px;
+  }
+}

@@ -1,0 +1,140 @@
+:root {
+  --color-background: #090212;
+  --color-surface: #0e0b1f;
+  --color-surface-light: rgba(26, 31, 62, 0.3);
+  --color-primary-text: #f1eafa;
+  --color-secondary-text: #b8b4cb;
+  --color-accent-text: #e4dffa;
+  --color-gradient-start: #5565e3;
+  --color-gradient-end: #aa32fa;
+  --font-primary: 'Expo Arabic', 'Lora', serif;
+  --font-secondary: 'Inter', 'Nunito', sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary-text);
+  font-family: var(--font-primary);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.page-wrapper {
+  max-width: 1920px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: 1408px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gradient-text {
+  background: linear-gradient(129deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 108.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-title-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.section-title-decorator {
+  width: 4px;
+  height: 64px;
+  background: linear-gradient(180deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 100%);
+  border-radius: 2px;
+}
+
+.section-title {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 64px;
+  color: var(--color-accent-text);
+}
+
+.section-subtitle {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #d6d1eb;
+}
+
+.section-text {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--color-secondary-text);
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 32px;
+  border-radius: 20px;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 24px;
+  color: #ffffff;
+  background: linear-gradient(131deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 128.7%);
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+  .section-title {
+    font-size: 48px;
+  }
+  .section-subtitle {
+    font-size: 28px;
+  }
+  .section-text {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  .section-title {
+    font-size: 36px;
+  }
+  .section-subtitle {
+    font-size: 24px;
+  }
+  .section-text {
+    font-size: 18px;
+  }
+}

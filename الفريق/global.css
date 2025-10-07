@@ -1,0 +1,24 @@
+:root {
+  --color-bg: #0A081A;
+  --color-card-bg: #0e0b1f;
+  --color-button-inactive-bg: #120e27;
+  --color-button-active-bg: #4c3cac;
+  --color-text-primary: #cbc6e0;
+  --color-text-secondary: #aaa6bb;
+  --color-text-inactive: #908d9e;
+  --font-primary: 'Expo Arabic', sans-serif;
+  --font-secondary: 'Readex Pro', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-secondary);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  direction: rtl;
+}
+
+* {
+  box-sizing: border-box;
+}

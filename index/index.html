@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Arabic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Inter:wght@400;700&family=Lora:wght@700&family=Nunito:wght@300;400;500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+        background-color: #0e0b1f;
+        padding: 20px 0;
+        border-radius: 0 0 100px 100px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+    }
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo-area .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .logo-img {
+        width: 76px;
+        height: 71px;
+    }
+    .logo-text {
+        color: #fafaff;
+        font-family: 'Cairo', sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+    }
+    .main-nav ul {
+        display: flex;
+        gap: 16px;
+    }
+    .main-nav a {
+        color: #eef0f2;
+        font-family: 'Inter', sans-serif;
+        font-size: 20px;
+        padding: 12px;
+        transition: color 0.3s;
+    }
+    .main-nav a:hover {
+        color: var(--text-light);
+    }
+    .lang-switcher {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background-color: #151a33;
+        border-radius: 40px;
+        padding: 8px;
+    }
+    .lang-option {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 14px;
+        border-radius: 40px;
+        cursor: pointer;
+        color: #d6d1eb;
+        font-size: 20px;
+    }
+    .lang-option.active {
+        background-color: #9456bf;
+    }
+    .lang-option img {
+        width: 30px;
+        height: 30px;
+    }
+    .menu-toggle {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    .menu-toggle span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background-color: white;
+        margin: 5px 0;
+    }
+
+    @media (max-width: 992px) {
+        .main-nav {
+            display: none;
+        }
+        .menu-toggle {
+            display: block;
+        }
+    }
+    @media (max-width: 768px) {
+        .logo-text {
+            display: none;
+        }
+    }
+
+/* CSS for section section:hero */
+#hero {
+        padding-top: 120px;
+        padding-bottom: 80px;
+        text-align: center;
+    }
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        margin-bottom: 52px;
+    }
+    .hero-content h1 {
+        color: #f1eafa;
+        font-family: 'Cairo', sans-serif;
+        font-weight: 500;
+        font-size: 58px;
+        line-height: 1.2;
+    }
+    .hero-content h1 .highlight {
+        font-family: 'Lora', serif;
+        font-weight: 700;
+        font-size: 74px;
+        background: linear-gradient(129deg, #5565e3 0%, #aa32fa 108.57%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-fill-color: transparent;
+    }
+    .hero-content .section-subtitle {
+        font-size: 40px;
+        color: #ffffff;
+    }
+    .hero-subtext {
+        color: #908d9e;
+        font-family: 'Cairo', sans-serif;
+        font-size: 32px;
+    }
+    .hero-gallery {
+        position: relative;
+        width: 100%;
+        height: 830px;
+        max-width: 1536px;
+        margin: 0 auto;
+    }
+    .gallery-img {
+        position: absolute;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+    .client-counter {
+        position: absolute;
+        top: 352px;
+        left: 68px;
+        text-align: center;
+    }
+    .client-text {
+        position: absolute;
+        top: 112.5px;
+        left: 69px;
+        display: flex;
+        flex-direction: column;
+    }
+    .client-number {
+        color: #e4dffa;
+        font-family: 'Nunito', sans-serif;
+        font-weight: 800;
+        font-size: 32px;
+    }
+    .client-label {
+        color: #aaa6bb;
+        font-family: 'Nunito', sans-serif;
+        font-size: 20px;
+    }
+    .hero-cta {
+        position: absolute;
+        bottom: 86px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 10px 42px;
+    }
+    @media (max-width: 1200px) {
+        .hero-gallery {
+            transform: scale(0.8);
+            height: 664px;
+            margin-top: -80px;
+        }
+    }
+    @media (max-width: 768px) {
+        .hero-content h1 {
+            font-size: 40px;
+        }
+        .hero-content h1 .highlight {
+            font-size: 50px;
+        }
+        .hero-content .section-subtitle {
+            font-size: 28px;
+        }
+        .hero-subtext {
+            font-size: 22px;
+        }
+        .hero-gallery {
+            transform: scale(0.6);
+            height: 498px;
+            margin-top: -150px;
+        }
+    }
+    @media (max-width: 576px) {
+        .hero-gallery {
+            display: none;
+        }
+        .hero-content {
+            margin-bottom: 0;
+        }
+    }
+
+/* CSS for section section:clients */
+#clients {
+        background-color: #120e27;
+        padding: 32px 0;
+    }
+    .logos-container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+    .logos-container img {
+        max-height: 33px;
+        opacity: 0.8;
+        transition: opacity 0.3s;
+    }
+    .logos-container img:hover {
+        opacity: 1;
+    }
+
+/* CSS for section section:about */
+.about-grid {
+        display: grid;
+        grid-template-columns: 1fr 422px;
+        gap: 128px;
+        align-items: center;
+    }
+    .about-content {
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+    }
+    .title-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+    .title-line {
+        width: 64px;
+        height: 2px;
+        background-color: #fff;
+    }
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 90px;
+    }
+    .stat-item {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .stat-header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+    .stat-number {
+        font-family: 'Cairo', sans-serif;
+        font-weight: 500;
+        font-size: 36px;
+        background: var(--primary-grad);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-fill-color: transparent;
+    }
+    .stat-header img {
+        width: 54px;
+        height: 54px;
+    }
+    .stat-label {
+        color: #ffffff;
+        font-family: 'Cairo', sans-serif;
+        font-size: 16px;
+        text-align: right;
+    }
+    .about-image img {
+        width: 100%;
+        height: 599px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+    .why-us-section {
+        margin-top: 128px;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+    }
+    .why-us-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 32px;
+    }
+    .why-us-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        gap: 18px;
+    }
+    .why-us-item img {
+        width: 54px;
+        height: 54px;
+    }
+    .why-us-item h3 {
+        color: #ffffff;
+        font-family: 'Cairo', sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+    }
+    .why-us-item p {
+        color: #b8b4cb;
+        font-family: 'Cairo', sans-serif;
+        font-size: 20px;
+    }
+    @media (max-width: 1200px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+        }
+        .about-image {
+            display: none;
+        }
+        .why-us-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    @media (max-width: 768px) {
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+        .why-us-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+/* CSS for section section:services */
+.services-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 32px;
+        margin-bottom: 128px;
+        max-width: 757px;
+        margin-right: auto;
+        margin-left: 0;
+    }
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 96px 128px;
+    }
+    .service-card {
+        background-color: var(--card-bg);
+        border-radius: 20px;
+        padding: 48px;
+        position: relative;
+    }
+    .service-icon-wrapper {
+        position: absolute;
+        top: -42px;
+        right: 48px;
+        width: 84px;
+        height: 84px;
+        background: var(--primary-grad);
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .service-icon-wrapper img {
+        width: 32px;
+        height: 32px;
+    }
+    .service-card-content {
+        display: flex;
+        gap: 32px;
+    }
+    .service-details {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+        padding-top: 32px;
+    }
+    .service-details h3 {
+        color: #e4dffa;
+        font-size: 32px;
+        font-weight: 500;
+    }
+    .service-details p {
+        color: #b8b4cb;
+        font-size: 20px;
+        line-height: 1.5;
+    }
+    .service-checklist {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding-top: 32px;
+    }
+    .service-checklist ul {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .service-checklist li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--text-dark);
+        font-size: 20px;
+    }
+    .service-checklist li img {
+        width: 22px;
+        height: 22px;
+    }
+    .view-all {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #d3ceec;
+        font-size: 20px;
+        font-weight: 500;
+        margin-top: 16px;
+    }
+    .view-all img {
+        transform: rotate(90deg);
+    }
+    @media (max-width: 1200px) {
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+        .services-header {
+            margin-right: 0;
+            align-items: center;
+            text-align: center;
+        }
+    }
+    @media (max-width: 768px) {
+        .service-card-content {
+            flex-direction: column;
+        }
+    }
+
+/* CSS for section section:testimonials */
+.testimonials-grid {
+        display: grid;
+        grid-template-columns: 584px 1fr;
+        gap: 100px;
+        align-items: center;
+    }
+    .testimonials-content {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .testimonials-visual {
+        position: relative;
+        width: 870px;
+        height: 636px;
+    }
+    .map-bg {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+    .client-avatar {
+        position: absolute;
+        width: 74px;
+        height: 74px;
+        border-radius: 50%;
+        border: 4px solid var(--text-dark);
+        object-fit: cover;
+    }
+    .stats-box {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #0e071e;
+        border-radius: 20px;
+        padding: 24px;
+        width: 317px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+    .stats-box-top {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+    }
+    .stats-box-item { text-align: center; }
+    .stats-box-number { font-size: 24px; font-weight: 800; color: #e4dffa; }
+    .stats-box-label { font-size: 14px; color: var(--text-medium); display: block; }
+    .stats-box-title { font-size: 20px; font-weight: 500; color: #e4dffa; }
+    .stats-box-divider { width: 4px; height: 24px; background-color: #fff; border-radius: 2px; }
+    .stats-box-bottom { display: flex; align-items: center; gap: 16px; }
+    .avatar-stack { display: flex; }
+    .avatar-stack img { width: 26px; height: 26px; border-radius: 50%; border: 1px solid #e4dffa; margin-right: -10px; }
+    .satisfied-customer-box { background-color: #292342; border-radius: 16px; padding: 10px; font-size: 12px; color: #b8b4cb; }
+    .testimonial-slider { display: flex; align-items: center; justify-content: center; gap: 32px; margin-top: 64px; }
+    .slider-arrow { background: none; border: none; cursor: pointer; }
+    .testimonial-card { background: var(--card-bg); border-radius: 20px; padding: 32px; max-width: 633px; text-align: right; }
+    .testimonial-card p { color: #cbc6e0; font-size: 24px; line-height: 1.5; margin: 16px 0; }
+    .quote-start { float: right; }
+    .quote-end { float: left; }
+    .author-info { margin-top: 32px; }
+    .author-info h4 { color: var(--text-medium); font-size: 20px; font-weight: 300; }
+    .author-info span { color: var(--text-dark); font-size: 14px; }
+    @media (max-width: 1200px) {
+        .testimonials-grid { grid-template-columns: 1fr; text-align: center; }
+        .testimonials-content { align-items: center; }
+        .title-wrapper { flex-direction: column; }
+        .testimonials-visual { margin: 0 auto; }
+    }
+    @media (max-width: 768px) {
+        .testimonials-visual { transform: scale(0.8); height: auto; }
+        .testimonial-slider { flex-direction: column; }
+    }
+
+/* CSS for section section:contact */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 128px; align-items: flex-start; }
+    .contact-info { display: flex; flex-direction: column; gap: 64px; }
+    .contact-header { display: flex; flex-direction: column; gap: 32px; align-items: flex-end; }
+    .contact-details { display: flex; flex-direction: column; gap: 48px; }
+    .contact-item { display: flex; gap: 16px; align-items: flex-start; text-align: right; }
+    .contact-item img { width: 24px; height: 24px; margin-top: 5px; }
+    .contact-item h4 { font-size: 24px; font-weight: 400; color: var(--text-medium); margin-bottom: 8px; }
+    .contact-item p { font-size: 24px; font-weight: 500; color: #e4dffa; }
+    .map-container img { width: 100%; border-radius: 20px; object-fit: cover; height: 479px; }
+    .contact-form-wrapper { background-color: #0e071e; border-radius: 20px; padding: 32px; }
+    .contact-form { display: flex; flex-direction: column; gap: 24px; }
+    .form-row { display: flex; gap: 29px; }
+    .form-group { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .form-group label { color: #cbc6e0; font-size: 20px; text-align: right; }
+    .input-wrapper { position: relative; display: flex; align-items: center; background-color: #181227; border-radius: 16px; }
+    .input-wrapper input, .input-wrapper select, .input-wrapper textarea { width: 100%; background: none; border: none; padding: 12px 16px 12px 48px; color: var(--text-medium); font-size: 16px; font-family: 'Cairo', sans-serif; }
+    .input-wrapper select { appearance: none; -webkit-appearance: none; padding-right: 16px; }
+    .input-wrapper textarea { padding: 12px 16px; resize: vertical; }
+    .input-wrapper img { position: absolute; left: 16px; width: 24px; height: 24px; pointer-events: none; }
+    .input-wrapper .textarea-icon { top: 12px; }
+    .submit-btn { width: 100%; padding: 16px; font-size: 24px; font-weight: 600; }
+    @media (max-width: 1200px) { .contact-grid { grid-template-columns: 1fr; } .contact-info { order: 2; } .contact-form-wrapper { order: 1; } }
+    @media (max-width: 768px) { .form-row { flex-direction: column; } }
+
+/* CSS for section section:footer */
+.site-footer {
+        background-color: var(--card-bg);
+        padding: 42px 0;
+        border-radius: 100px 100px 0 0;
+    }
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 48px;
+    }
+    .footer-about {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 24px;
+        max-width: 409px;
+        text-align: right;
+    }
+    .footer-about .logo { display: flex; align-items: center; gap: 8px; }
+    .footer-about .logo-img { width: 76px; height: 71px; }
+    .footer-about .logo-text { color: #fafaff; font-family: 'Cairo', sans-serif; font-size: 32px; font-weight: 700; }
+    .footer-about p { color: var(--text-medium); font-size: 16px; line-height: 30px; }
+    .social-links { display: flex; gap: 24px; align-items: center; }
+    .social-links a img { width: 32px; height: 32px; }
+    .social-icon-box { border: 1.5px solid #706b80; border-radius: 50%; padding: 6px; display: flex; }
+    .social-icon-box img { width: 20px; height: 20px; }
+    .footer-links-grid { display: flex; gap: 120px; }
+    .footer-links-col { display: flex; flex-direction: column; align-items: flex-end; gap: 16px; }
+    .footer-links-col h4 { color: #e4dffa; font-size: 20px; font-weight: 500; margin-bottom: 16px; }
+    .footer-links-col ul { display: flex; flex-direction: column; gap: 12px; }
+    .footer-links-col a { color: var(--text-medium); font-size: 16px; }
+    @media (max-width: 992px) {
+        .footer-container { flex-direction: column; align-items: center; text-align: center; }
+        .footer-about { align-items: center; }
+        .footer-links-grid { justify-content: center; width: 100%; gap: 48px; }
+        .footer-links-col { align-items: center; }
+    }
+    @media (max-width: 768px) {
+        .footer-links-grid { flex-direction: column; align-items: center; }
+    }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+    <div class="container header-container">
+        <div class="logo-area">
+            <a href="#" class="logo">
+                <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="Logo" class="logo-img">
+                <span class="logo-text">إسبوت إمباكت</span>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#about">عنا نحن</a></li>
+                <li><a href="#services">خدمتنا</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <div class="lang-option active">
+                <img src="images/094cc3f8881b4d668037f29c0ecafee4af3167ee.png" alt="Bright mode icon">
+            </div>
+            <div class="lang-option">
+                <span>انجليزي</span>
+            </div>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+<section id="hero">
+    <div class="decorative-blur" style="background-color: #3c3180; filter: blur(400px); width: 164px; height: 164px; top: 50px; left: 10%;"></div>
+    <div class="decorative-blur" style="background-color: #341a64; filter: blur(500px); width: 214px; height: 210px; top: 150px; right: 5%;"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1>
+                مشاريعك تريدها أن <span class="highlight">تلمع</span>
+            </h1>
+            <p class="section-subtitle">خلك على الطريق الأسرع للنجاح الرقمي معنا!</p>
+            <p class="hero-subtext">جاهز تخلي مشروعك يتكلم عن نفسه؟</p>
+        </div>
+
+        <!--merged image-->
+        <div class="hero-gallery">
+            <img src="images/24af4c1ab1e9b33d8798fa487099665e11093797.png" alt="Project image 1" class="gallery-img" style="width: 250px; height: 283px; top: 255px; left: 333px;">
+            <img src="images/I416_4191_315_1678.svg" alt="Project image 2" class="gallery-img" style="width: 250px; height: 370px; top: 0px; left: 629px;">
+            <img src="images/62f3aa4be3fc6233b60b2ab7b673759b129c22b2.png" alt="Project image 3" class="gallery-img" style="width: 250px; height: 314px; top: 90px; left: 925px;">
+            <img src="images/17e75ea26f3f6353cdcb01f220dfed7866b5492a.png" alt="Project image 4" class="gallery-img" style="width: 250px; height: 305px; top: 255px; left: 1221px;">
+            <div class="client-counter">
+                <img src="images/I416_4191_315_1671.svg" alt="Client avatars" style="width: 219px; height: 96px;">
+                <div class="client-text">
+                    <span class="client-number">2 K</span>
+                    <span class="client-label">عميل</span>
+                </div>
+            </div>
+            <a href="#" class="gradient-btn hero-cta">شاهد أعمالنا</a>
+        </div>
+    </div>
+</section>
+<section id="clients">
+    <div class="container">
+        <div class="logos-container">
+            <img src="images/416_4199.svg" alt="Unilever logo">
+            <img src="images/416_4203.svg" alt="Aramark logo">
+            <img src="images/416_4207.svg" alt="McDonalds logo">
+            <img src="images/416_4211.svg" alt="Yamaha logo">
+            <img src="images/416_4215.svg" alt="Pepsi logo">
+            <img src="images/416_4219.svg" alt="Marriot logo">
+            <img src="images/416_4223.svg" alt="Shell logo">
+            <img src="images/416_4227.svg" alt="Subway logo">
+        </div>
+    </div>
+</section>
+<section id="about">
+    <div class="decorative-blur" style="background-color: #3c3180; filter: blur(700px); width: 598px; height: 598px; top: 10%; right: -15%;"></div>
+    <div class="decorative-blur" style="background-color: #3c3180; filter: blur(800px); width: 598px; height: 598px; bottom: 5%; left: -20%;"></div>
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-content">
+                <div class="title-wrapper">
+                    <h2 class="section-title">من نحن</h2>
+                    <div class="title-line"></div>
+                </div>
+                <p class="section-subtitle">نحب نحكي القصص، بس على طريقتنا!</p>
+                <p class="section-description">سواء عن طريق موقع أنيق، محتوى مرئي، أو حملة تسويقية ذكية… شغلنا دايم فيه فكرة، لمسة، وروح.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-number">87</span>
+                            <img src="images/416_4244.svg" alt="Task icon">
+                        </div>
+                        <p class="stat-label">مشروع منجز</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-number">45</span>
+                            <img src="images/416_4250.svg" alt="Team icon">
+                        </div>
+                        <p class="stat-label">عضو بالفريق</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-number">100+</span>
+                            <img src="images/416_4257.svg" alt="Idea icon">
+                        </div>
+                        <p class="stat-label">فكرة تحولت لواقع</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <span class="stat-number">320</span>
+                            <img src="images/416_4263.svg" alt="Happy client icon">
+                        </div>
+                        <p class="stat-label">عميل راضي</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/17e75ea26f3f6353cdcb01f220dfed7866b5492a.png" alt="Team working in an office">
+            </div>
+        </div>
+        <div class="why-us-section">
+            <h2 class="section-title" style="text-align: center;">لماذا تختارنا</h2>
+            <div class="why-us-grid">
+                <div class="why-us-item">
+                    <img src="images/I416_4269_330_2314.svg" alt="Brains icon">
+                    <h3>لأننا نفهمك</h3>
+                    <p>ونفهم السوق بكل تقلباته واتجاهاته.</p>
+                </div>
+                <div class="why-us-item">
+                    <img src="images/I416_4269_330_2306.svg" alt="Search icon">
+                    <h3>نحب التفاصيل الصغيرة</h3>
+                    <p>اللي تصنع فرق كبير في النتيجة.</p>
+                </div>
+                <div class="why-us-item">
+                    <img src="images/I416_4269_330_2300.svg" alt="Delivery time icon">
+                    <h3>نسلم بسرعة</h3>
+                    <p>تصلك خدماتنا بسرعة بدون ما نضحي بالجودة.</p>
+                </div>
+                <div class="why-us-item">
+                    <img src="images/I416_4269_330_2294.svg" alt="Approved delivery icon">
+                    <h3>نقدم أفكار ما تنسى</h3>
+                    <p>تترك أثر وتخلي اسمك حاضر.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="services">
+    <div class="decorative-blur" style="background-color: #341b68; filter: blur(300px); width: 279px; height: 279px; top: 5%; left: 10%;"></div>
+    <div class="container">
+        <div class="services-header">
+            <div class="title-wrapper">
+                <h2 class="section-title">خدمتنا</h2>
+                <div class="title-line"></div>
+            </div>
+            <p class="section-subtitle">إحنا هنا علشان نسهّل عليك مشوارك الرقمي، بخطوات مدروسة ونتائج مبهرة تترك أثر.</p>
+            <p class="section-description">نقدّم مجموعة متكاملة من الخدمات الرقمية، مصمّمة علشان تساعدك تبرز وتكبر في السوق.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon-wrapper">
+                    <img src="images/I416_4281_321_1307_104_2977.svg" alt="Design Tools Icon">
+                </div>
+                <div class="service-card-content">
+                    <div class="service-details">
+                        <h3>تصميم تجربة و واجهة المستخدم</h3>
+                        <p>نصمّم تجارب وواجهات استخدام تركّز على سهولة التنقّل، وضوح المحتوى، وجودة التفاعل.</p>
+                    </div>
+                    <div class="service-checklist">
+                        <ul>
+                            <li><img src="images/I416_4281_321_1291.svg" alt="checkmark"><span>تصميم تجربة وواجهة المستخدم للمواقع</span></li>
+                            <li><img src="images/I416_4281_321_1295.svg" alt="checkmark"><span>تحليل المشاريع البرمجية</span></li>
+                            <li><img src="images/I416_4281_321_1299.svg" alt="checkmark"><span>تصميم التطبيقات</span></li>
+                        </ul>
+                        <a href="#" class="view-all">عرض الكل <img src="images/I416_4281_330_3400_330_2746.svg" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon-wrapper">
+                    <img src="images/I416_4282_321_1307.svg" alt="Marketing Icon">
+                </div>
+                <div class="service-card-content">
+                    <div class="service-details">
+                        <h3>التسويق الإلكتروني</h3>
+                        <p>من وسائل التواصل لإدارة المحتوى، نساعدك توصل للجمهور الصح وتحقق نتائج حقيقية وملموسة .</p>
+                    </div>
+                    <div class="service-checklist">
+                        <ul>
+                            <li><img src="images/I416_4282_321_1291.svg" alt="checkmark"><span>التسويق عبر محركات البحث</span></li>
+                            <li><img src="images/I416_4282_321_1295.svg" alt="checkmark"><span>التسويق عبر وسائل التواصل الاجتماعي</span></li>
+                            <li><img src="images/I416_4282_321_1299.svg" alt="checkmark"><span>الإعلانات المدفوعة</span></li>
+                        </ul>
+                        <a href="#" class="view-all">عرض الكل <img src="images/I416_4282_330_3400_330_2746.svg" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon-wrapper">
+                    <img src="images/I416_4284_321_1307.svg" alt="Media Icon">
+                </div>
+                <div class="service-card-content">
+                    <div class="service-details">
+                        <h3>إنتاج المحتوى الإعلامي</h3>
+                        <p>ننتج لك محتوى بصري جذاب وإبداعي يعبر عن هويتك ويشد انتباه جمهورك من اللحظة الأولى</p>
+                    </div>
+                    <div class="service-checklist">
+                        <ul>
+                            <li><img src="images/I416_4284_321_1291.svg" alt="checkmark"><span>جرافيكس</span></li>
+                            <li><img src="images/I416_4284_321_1295.svg" alt="checkmark"><span>تصميم الرسوم المتحركة</span></li>
+                            <li><img src="images/I416_4284_321_1299.svg" alt="checkmark"><span>التصوير الجوي</span></li>
+                        </ul>
+                        <a href="#" class="view-all">عرض الكل <img src="images/I416_4284_330_3400_330_2746.svg" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon-wrapper">
+                    <img src="images/I416_4286_321_1307_104_6147.svg" alt="Code Icon">
+                </div>
+                <div class="service-card-content">
+                    <div class="service-details">
+                        <h3>تطوير المواقع والتطبيقات</h3>
+                        <p>نستخدم أحدث التقنيات لجعل موقعك الإلكتروني أو تطبيقك جاهزين للمنافسة من اليوم الأول.</p>
+                    </div>
+                    <div class="service-checklist">
+                        <ul>
+                            <li><img src="images/I416_4286_321_1291.svg" alt="checkmark"><span>برمجة المواقع الإلكترونية</span></li>
+                            <li><img src="images/I416_4286_321_1295.svg" alt="checkmark"><span>برمجة التطبيقات</span></li>
+                            <li><img src="images/I416_4286_321_1299.svg" alt="checkmark"><span>برمجة الأنظمة</span></li>
+                        </ul>
+                        <a href="#" class="view-all">عرض الكل <img src="images/I416_4286_330_3400_330_2746.svg" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="testimonials">
+    <div class="container">
+        <div class="testimonials-grid">
+            <div class="testimonials-content">
+                <div class="title-wrapper">
+                    <h2 class="section-title">آراء عملائنا</h2>
+                    <div class="title-line"></div>
+                </div>
+                <p class="section-subtitle">خدمتنا تتكلم عنّا… بس آراء عملائنا تقول كل شي!</p>
+                <p class="section-description">كل تجربة ننجزها تترك أثر، وآراء عملائنا تعكس التزامنا بالجودة والاحترافية.</p>
+            </div>
+            <!--merged image-->
+            <div class="testimonials-visual">
+                <img src="images/814a1f9a5e4876aef74355a49b213e1a25e4d7f3.png" alt="World map background" class="map-bg">
+                <img src="images/929ab3f2b5785f228b64488bbcb9b50f3bb98bfd.png" alt="Client photo" class="client-avatar" style="top: 188px; left: 145px;">
+                <img src="images/4bbbf9b51999bd16c708c7cb9428d3337f0210aa.png" alt="Client photo" class="client-avatar" style="top: 130px; right: 104px;">
+                <img src="images/05a9c07e6d208accd929830a295f85b29e9afb0c.png" alt="Client photo" class="client-avatar" style="bottom: 146px; left: 203px;">
+                <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="Client photo" class="client-avatar" style="bottom: 138px; right: 74px;">
+                <div class="stats-box">
+                    <div class="stats-box-top">
+                        <div class="stats-box-item">
+                            <span class="stats-box-number">98</span>
+                            <span class="stats-box-label">المشاريع المنجزة</span>
+                        </div>
+                        <div class="stats-box-divider"></div>
+                        <div class="stats-box-item">
+                            <span class="stats-box-title">عملاء حول العالم</span>
+                            <span class="stats-box-label">مشاريع متنوعة نفذناها</span>
+                        </div>
+                    </div>
+                    <div class="stats-box-bottom">
+                        <div class="avatar-stack">
+                            <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+                            <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+                            <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+                            <img src="images/fe6e122429d57d168f64cd786cf3c0b44ef59f7d.png" alt="avatar">
+                        </div>
+                        <div class="satisfied-customer-box">
+                            <span>more than <span style="font-weight: 600;">2K </span>Satisfied Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-slider">
+            <button class="slider-arrow prev"><img src="images/I416_4322_327_1566.svg" alt="Previous"></button>
+            <div class="testimonial-card">
+                <img src="images/I416_4322_327_1612.svg" alt="quote" class="quote-start">
+                <p>فريق مميز يمتلك الخبرة والمعرفة لتحقيق الطموحات بأسلوب فريد، إبداعي، وعصري، مع لمسة ذهبية.</p>
+                <img src="images/I416_4322_327_1615.svg" alt="quote" class="quote-end">
+                <div class="author-info">
+                    <h4>محمد الغامدي</h4>
+                    <span>المدير التنفيذي - شركة انتراكت كوم</span>
+                </div>
+            </div>
+            <button class="slider-arrow next"><img src="images/I416_4322_327_1568.svg" alt="Next"></button>
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <div class="decorative-blur" style="background-color: #3c3180; filter: blur(800px); width: 429px; height: 440px; top: 10%; right: 5%;"></div>
+    <div class="decorative-blur" style="background-color: #341b68; filter: blur(460px); width: 287px; height: 287px; bottom: 20%; left: 15%;"></div>
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-header">
+                    <div class="title-wrapper">
+                        <h2 class="section-title">تواصل معنا</h2>
+                        <div class="title-line"></div>
+                    </div>
+                    <p class="section-subtitle">جاهز تبدأ؟ إحنّا جاهزين نسمعك.</p>
+                    <p class="section-description">كل فكرة عظيمة تبدأ بخطوة… وخطوتك الأولى تبدأ من هنا!</p>
+                </div>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <img src="images/I416_4384_104_3273.svg" alt="Location icon">
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>جدة، شارع حائل، مركز حائل التجاري</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <img src="images/I416_4389_104_2220.svg" alt="Email icon">
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@spotimpact.co</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <img src="images/I416_4394_104_4145.svg" alt="Phone icon">
+                        <div>
+                            <h4>رقم التواصل</h4>
+                            <p>+966 560 038 560</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <img src="images/7a7c0604cfb6ff57f673922c74c2159ba19f6087.png" alt="Location map">
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">الأسم *</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="name" placeholder="أكتب اسمك">
+                                <img src="images/I416_4342_104_2107.svg" alt="user icon">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الألكتروني *</label>
+                            <div class="input-wrapper">
+                                <input type="email" id="email" placeholder="ادخل بريدك">
+                                <img src="images/I416_4336_104_2220.svg" alt="email icon">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">عنوان الموضوع *</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="subject" placeholder="اكتب عنوان الموضوع">
+                            <img src="images/I416_4348_104_7313.svg" alt="bookmark icon">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service-type">نوع الخدمة</label>
+                        <div class="input-wrapper">
+                            <select id="service-type">
+                                <option>أختر نوع الخدمة</option>
+                            </select>
+                            <img src="images/I416_4355_104_7170.svg" alt="service icon">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="sub-service">الخدمة الفرعية</label>
+                        <div class="input-wrapper">
+                            <select id="sub-service">
+                                <option>أختر الخدمة الفرعية</option>
+                            </select>
+                            <img src="images/I416_4362_104_7039.svg" alt="sub-service icon">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">الرسالة *</label>
+                        <div class="input-wrapper">
+                            <textarea id="message" placeholder="أكتب محتوى رسالتك هنا" rows="4"></textarea>
+                            <img src="images/I416_4368_104_6335.svg" alt="note icon" class="textarea-icon">
+                        </div>
+                    </div>
+                    <button type="submit" class="gradient-btn submit-btn">إرسال</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<footer id="footer" class="site-footer">
+    <div class="container footer-container">
+        <div class="footer-about">
+            <a href="#" class="logo">
+                <img src="images/ed9c8e51ee7362c629ab5e712e015db890fceb27.png" alt="Logo" class="logo-img">
+                <span class="logo-text">إسبوت إمباكت</span>
+            </a>
+            <p>نحن لا نقدم خدمات فقط، بل نوفر تجربة متكاملة تجعل مشروعك يبرز بثقة في السوق.</p>
+            <div class="social-links">
+                <a href="#"><img src="images/I416_4464_104_5673.svg" alt="Instagram"></a>
+                <a href="#" class="social-icon-box"><img src="images/416_4466.svg" alt="Facebook"></a>
+                <a href="#"><img src="images/416_4467.svg" alt="Twitter"></a>
+                <a href="#"><img src="images/416_4469.svg" alt="WhatsApp"></a>
+            </div>
+        </div>
+        <div class="footer-links-grid">
+            <div class="footer-links-col">
+                <h4>الشركة</h4>
+                <ul>
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="#">فريقنا</a></li>
+                    <li><a href="#">التوظيف</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>أستكشف</h4>
+                <ul>
+                    <li><a href="#">الصفحة الرئيسية</a></li>
+                    <li><a href="#">الخدمات</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>الدعم</h4>
+                <ul>
+                    <li><a href="#">التواصل</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                    <li><a href="#">شروط الخدمة</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
